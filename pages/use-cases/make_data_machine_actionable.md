@@ -15,7 +15,7 @@ By reusing existing semantic models and ontologies, you can represent these rela
   <h4>Example: Researcher</h4>
   <div class="example-content">
     <div class="example-panel active" data-example="1">
-      <p>I am working with patient data collected through an electronic data capture (EDC) system. My codebook already defines a variable called phenotypic_sex, with values linked to terms from the Phenotype and Trait Ontology (PATO). I want to create a semantic model that describes how these values relate to individual patients and use it to generate RDF from my data.</p>
+      <p>I am working with patient data collected through an electronic data capture (EDC) system. My codebook already defines a variable called phenotypic_sex, with values linked to terms from the <a href="https://obofoundry.org/ontology/pato.html">Phenotype and Trait Ontology (PATO)</a>. I want to create a semantic model that describes how these values relate to individual patients and use it to generate RDF from my data.</p>
     </div>
   </div>
 </div>

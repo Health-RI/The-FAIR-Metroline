@@ -18,13 +18,12 @@
 
 - title: "Define what you want to represent"
   status: "upcoming"
-  description: "
-      <ol>
-         <li>Review your existing data elements, their definitions and possible values to establish what information is already available.</li>
-         <li>Identify the entities, attributes, and relationships that need to be represented in your semantic model.</li>
-         <li>Describe the intended meaning of these relationships before deciding how to represent them technically.</li>
-      </ol>
-  "
+  description: |
+    <ol>
+      <li>Review your existing data elements, their definitions and possible values to establish what information is already available.</li>
+      <li>Identify the entities, attributes, and relationships that need to be represented in your semantic model.</li>
+      <li>Describe the intended meaning of these relationships before deciding how to represent them technically.</li>
+    </ol>
   step_ids:
     - 15
   examples:
@@ -50,13 +49,12 @@
 
 - title: "Find and reuse suitable concepts and relationships"
   status: "upcoming"
-  description: "
-      <ol>
-         <li>Search existing semantic models, standards and ontologies for concepts and relationships that represent the information identified in Step 1. See <a href='../../metroline_steps/create_or_reuse_a_semantic_model/'>Create or reuse a semantic (meta)data model</a> for suggestions on where to search.</li>
-         <li>Assess whether the available concepts accurately reflect the intended meaning of your data. Avoid reusing concepts solely because they have similar names.</li>
-         <li>Select suitable concepts and relationships, record their identifiers (IRIs) so that they can be referenced unambiguously when defining the RDF pattern in Step 3, and determine whether any additional concepts need to be defined.</li>
-      </ol>
-  "
+  description: |
+    <ol>
+      <li>Search existing semantic models, standards and ontologies for concepts and relationships that represent the information identified in Step 1. See <a href='../../metroline_steps/create_or_reuse_a_semantic_model/'>Create or reuse a semantic (meta)data model</a> for suggestions on where to search.</li>
+      <li>Assess whether the available concepts accurately reflect the intended meaning of your data. Avoid reusing concepts solely because they have similar names.</li>
+      <li>Select suitable concepts and relationships, record their identifiers (IRIs) so that they can be referenced unambiguously when defining the RDF pattern in Step 3, and determine whether any additional concepts need to be defined.</li>
+    </ol>
   step_ids:
     - 15
     - 16
@@ -83,13 +81,12 @@
 
 - title: "Define the RDF pattern"
   status: "upcoming"
-  description: "
-      <ol>
-         <li>Determine how the selected concepts and relationships should be represented in RDF, including which entities are connected and how.</li>
-         <li>Create an RDF pattern using the selected ontology terms and identifiers.</li>
-         <li>Review the pattern to ensure it represents the intended meaning of your data and document any important modelling decisions.</li>
-      </ol>
-  "
+  description: |
+    <ol>
+      <li>Determine how the selected concepts and relationships should be represented in RDF, including which entities are connected and how.</li>
+      <li>Create an RDF pattern using the selected ontology terms and identifiers.</li>
+      <li>Review the pattern to ensure it represents the intended meaning of your data and document any important modelling decisions.</li>
+    </ol>
   step_ids:
     - 15
     - 16
@@ -98,8 +95,8 @@
       description: |
         Using the concepts selected in Step 2, I create an RDF pattern that connects a patient to a PATO-coded phenotypic sex value.<br><br>
         Conceptually, the pattern looks like this:
-        <img src='../../assets/img/use-cases/make_data_machine_actionable/pattern.png' alt='RDF pattern for patient phenotypic sex: ?patient has rdf:type schema:Patient and is linked through RO:0002200 (has phenotype) to ?phenotypicSex, whose possible values from the codebook are PATO:0000383 (female) and PATO:0000384 (male)' style='max-width: 100%; height: auto; display: block; margin: 0.75rem 0;'>
-        This means that each patient can be linked directly to the appropriate PATO term using the has phenotype relationship.<br><br>
+        <img src='../../assets/img/use-cases/make_data_machine_actionable/pattern.png' alt='RDF pattern for patient phenotypic sex: ?patient has rdf:type schema:Patient and is linked through RO:0002200 (has phenotype) to ?phenotypicSex, whose possible values from the codebook are PATO:0000383 (female) and PATO:0000384 (male)' style='width: 65%; max-width: 100%; height: auto; display: block; margin: 1rem auto;'>
+        This means that each patient can be linked directly to the appropriate PATO term using the <b>has phenotype</b> relationship.<br><br>
         The pattern uses:
         <ul>
           <li>schema:Patient to represent the patient.</li>
@@ -107,18 +104,20 @@
           <li>PATO:0000383 or PATO:0000384 to represent the phenotypic sex value.</li>
         </ul>
         The pattern specifies the structure that the data should follow. It does not yet contain records for individual patients. The actual patient identifiers and values will come from the EDC data in Steps 4 and 5.<br><br>
-        <b>Modelling note.</b> In this example, we link patients directly to PATO-coded values, such as PATO:0000383 (female) and PATO:0000384 (male), without representing each patient's phenotype separately. Although PATO defines these terms as ontology classes, OWL 2 punning allows their identifiers to be also used as individual values, with the two interpretations kept separate. This provides a concise way to represent the coded values. An alternative is to represent each patient's phenotype separately, which may be useful when additional information about that phenotype needs to be recorded.<br><br>
-        For simplicity, this example focuses on RDF generation without considering OWL reasoning. Applying the Relations Ontology axioms to this simplified pattern may cause patients linked to the same PATO-coded value to be inferred as the same individual, because RO:0002201 (the inverse of RO:0002200) is a functional property. Representing each patient's phenotype as a separate resource and classifying it using the corresponding PATO class avoids this issue.
+        <b>Modelling notes</b> 
+        <ul>
+        <li>In this example, we link patients directly to PATO-coded values, such as PATO:0000383 (female) and PATO:0000384 (male), without representing each patient's phenotype separately. Although PATO defines these terms as ontology classes, OWL 2 punning allows their identifiers to be also used as individual values, with the two interpretations kept separate. This provides a concise way to represent the coded values. An alternative is to represent each patient's phenotype separately, which may be useful when additional information about that phenotype needs to be recorded.</li>
+        <li>For simplicity, this example focuses on RDF generation without considering OWL reasoning. Applying the Relations Ontology axioms to this simplified pattern may cause patients linked to the same PATO-coded value to be inferred as the same individual, because RO:0002201 (the inverse of RO:0002200) is a functional property. Representing each patient's phenotype as a separate resource and classifying it using the corresponding PATO class avoids this issue.</li>
+        </ul>
 
 - title: "Map your data to the RDF pattern"
   status: "upcoming"
-  description: "
-      <ol>
-         <li>Use the RDF pattern defined in Step 3 as a guide for configuring the software that will transform your operational data into RDF.</li>
-         <li>Map the relevant fields and values from your source data to the corresponding concepts and relationships in the RDF pattern.</li>
-         <li>Configure the transformation software to generate RDF using these mappings, including rules for assigning consistent identifiers to the resources it creates.</li>
-      </ol>
-  "
+  description: |
+    <ol>
+      <li>Use the RDF pattern defined in Step 3 as a guide for configuring the software that will transform your operational data into RDF.</li>
+      <li>Map the relevant fields and values from your source data to the corresponding concepts and relationships in the RDF pattern.</li>
+      <li>Configure the transformation software to generate RDF using these mappings, including rules for assigning consistent identifiers to the resources it creates.</li>
+    </ol>
   step_ids:
     - 19
     - 20
@@ -150,13 +149,12 @@
 
 - title: "Generate and verify the RDF"
   status: "upcoming"
-  description: "
-      <ol>
-         <li>Use the configured transformation software to generate RDF from your operational data.</li>
-         <li>Check whether the generated RDF correctly represents the original data, including the identifiers, relationships and ontology-coded values.</li>
-         <li>Determine how the generated RDF will be stored or made available for further processing and querying, taking applicable access restrictions into account.</li>
-      </ol>
-  "
+  description: |
+    <ol>
+      <li>Use the configured transformation software to generate RDF from your operational data.</li>
+      <li>Check whether the generated RDF correctly represents the original data, including the identifiers, relationships and ontology-coded values.</li>
+      <li>Determine how the generated RDF will be stored or made available for further processing and querying, taking applicable access restrictions into account.</li>
+    </ol>
   step_ids:
     - 16
     - 20
@@ -193,7 +191,10 @@
 
 - title: "Done. You have generated and verified machine-readable RDF"
   status: "destination"
-  description: "You have generated RDF from your operational data using a consistent structure, with shared ontology terms describing their meaning and relationships. You have also verified that the generated RDF correctly represents the original data. The documented mappings can be reused to transform additional records, supporting automated interpretation, querying and interoperability."
+  description: |
+    You have generated RDF from your operational data using a consistent structure, with shared ontology terms describing their meaning and relationships. You have also verified that the generated RDF correctly represents the original data. The documented mappings can be reused to transform additional records, supporting automated interpretation, querying and interoperability.
   examples:
     - role: "Researcher"
-      description: "I have generated and verified RDF for a patient record from my EDC system. The RDF represents the patient as an instance of the Schema.org Patient class and links their phenotypic sex to the appropriate PATO term through the has phenotype relationship.<br><br>I can now use the same RDF pattern and mappings to transform additional patient records."
+      description: |
+        I have generated and verified RDF for a patient record from my EDC system. The RDF represents the patient as an instance of the Schema.org Patient class and links their phenotypic sex to the appropriate PATO term through the has phenotype relationship.<br><br>
+        I can now use the same RDF pattern and mappings to transform additional patient records.
