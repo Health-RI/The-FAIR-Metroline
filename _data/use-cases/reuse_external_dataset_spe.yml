@@ -23,7 +23,6 @@
          <li>Try to contact the data holder if information needed to assess suitability is missing.</li>
       </ol>
   "
-  # Resources: to be added
   examples:
     - role: "Researcher"
       description: "I search the <a href='https://catalogus.healthdata.nl/en/'>National Health Data Catalogue</a> and find the DiaGame Study: Lifestyle and Blood Glucose. Its description lists heart rate measurements and 52 participants with type 2 diabetes. I review the available documentation to assess whether the recording period and measurement methods could support my analysis."
@@ -70,7 +69,6 @@
          <li>Revise outputs if requested. Export only the files approved through this procedure.</li>
       </ol>
   "
-  # Resources: to be added
   examples:
     - role: "Researcher"
       description: "I analyse the heart rate measurements and prepare a group-level summary table and figure for my article. I submit these for output checking. If the review identifies information that could reveal individual participants, I revise the outputs. After approval, I export the permitted results."
@@ -89,8 +87,7 @@
   "
   step_ids:
     - 7
-    - 10 # Register resource-level metadata (if you created a new dataset)
-  # NOT FOUND in metroline_steps.yml: "Make dataset findable use case" (it is a use case, not a step; linked in the Tip above instead)
+    - 10
   examples:
     - role: "Researcher"
       description: "I document which DiaGame data I used, how I prepared the heart rate measurements and which analyses I performed. I cite the source dataset in my article. Where permitted and cleared for export, I share my scripts and a README explaining the processing steps and how other researchers can request access through the NGDC."

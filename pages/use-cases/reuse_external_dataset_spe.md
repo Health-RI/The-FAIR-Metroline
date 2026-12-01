@@ -1,8 +1,8 @@
 ---
 title: How to reuse an external dataset in a secure processing environment
-permalink: use-cases/reuse_external_dataset
-redirect_from: /scenarios/reuse_external_dataset
-page_id: reuse_external_dataset
+permalink: use-cases/reuse_external_dataset_spe
+redirect_from: /scenarios/reuse_external_dataset_spe
+page_id: reuse_external_dataset_spe
 custom_js: metro-timeline
 ---
 
