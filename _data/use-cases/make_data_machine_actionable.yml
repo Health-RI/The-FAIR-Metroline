@@ -1,0 +1,199 @@
+- status: "prerequisite"
+  text: "You know what you want to achieve: your FAIRification objectives are clear."
+  step_ids:
+    - 1
+
+- status: "prerequisite"
+  text: "A FAIR data steward can help you when needed."
+  step_ids:
+    - 3
+
+- status: "prerequisite"
+  text: "Your team has followed training where its knowledge has gaps."
+  step_ids:
+    - 4
+
+- status: "prerequisite"
+  text: "A codebook containing clearly defined data elements and their possible values. In this example, the values for phenotypic sex are already linked to PATO ontology terms."
+
+- title: "Define what you want to represent"
+  status: "upcoming"
+  description: "
+      <ol>
+         <li>Review your existing data elements, their definitions and possible values to establish what information is already available.</li>
+         <li>Identify the entities, attributes, and relationships that need to be represented in your semantic model.</li>
+         <li>Describe the intended meaning of these relationships before deciding how to represent them technically.</li>
+      </ol>
+  "
+  step_ids:
+    - 15
+  examples:
+    - role: "Researcher"
+      description: |
+        My enhanced codebook contains the variable phenotypic_sex, which describes the phenotypic sex of a patient. Its possible values are already linked to PATO:
+        <table>
+          <thead>
+            <tr><th>Variable</th><th>Meaning</th><th>Value</th><th>Ontology code</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>phenotypic_sex</td><td>Phenotypic sex of patient</td><td>Female</td><td>PATO:0000383</td></tr>
+            <tr><td>phenotypic_sex</td><td>Phenotypic sex of patient</td><td>Male</td><td>PATO:0000384</td></tr>
+          </tbody>
+        </table>
+        I want my semantic model to express two things:
+        <ul>
+          <li>A patient has a phenotypic sex value.</li>
+          <li>That value is represented by a PATO term.</li>
+        </ul>
+        For example, I want to express that Patient 123 has the phenotypic sex value Female.<br><br>
+        At this stage, I am defining what the model should express, without yet creating RDF for individual patients.
+
+- title: "Find and reuse suitable concepts and relationships"
+  status: "upcoming"
+  description: "
+      <ol>
+         <li>Search existing semantic models, standards and ontologies for concepts and relationships that represent the information identified in Step 1. See <a href='../../metroline_steps/create_or_reuse_a_semantic_model/'>Create or reuse a semantic (meta)data model</a> for suggestions on where to search.</li>
+         <li>Assess whether the available concepts accurately reflect the intended meaning of your data. Avoid reusing concepts solely because they have similar names.</li>
+         <li>Select suitable concepts and relationships, record their identifiers (IRIs) so that they can be referenced unambiguously when defining the RDF pattern in Step 3, and determine whether any additional concepts need to be defined.</li>
+      </ol>
+  "
+  step_ids:
+    - 15
+    - 16
+  examples:
+    - role: "Researcher"
+      description: |
+        I investigate existing healthcare standards and ontologies to find suitable concepts for representing patients and their phenotypic sex.<br><br>
+        I make the following choices:
+        <table>
+          <thead>
+            <tr><th>What I need</th><th>My decision</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Patient concept</td><td>Reuse schema:Patient from Schema.org</td></tr>
+            <tr><td>Phenotypic sex values</td><td>Reuse the existing PATO terms from my codebook</td></tr>
+            <tr><td>Relationship between patient and phenotypic sex</td><td>Reuse RO:0002200 (has phenotype) from the Relations Ontology</td></tr>
+            <tr><td>Additional concepts</td><td>No additional local concept is needed for this simple example</td></tr>
+          </tbody>
+        </table>
+        I choose schema:Patient because it represents a person receiving healthcare services. Unlike the more general schema:Person, it explicitly identifies the individual as a patient. It also suits my example better than alternatives such as the HL7 FHIR Patient resource, which represents demographic and administrative information about a patient rather than the individual directly.<br><br>
+        An important consideration is that Schema.org provides a property called schema:gender for describing gender. However, my codebook describes phenotypic sex, which is a biological characteristic distinct from gender. Its values are linked to PATO ontology terms, such as PATO:0000383 (female), which represents a phenotypic sex quality rather than a gender category. I therefore decide not to reuse schema:gender.<br><br>
+        Instead, I use the has phenotype relationship from the Relations Ontology to connect the patient directly to the appropriate PATO term.<br><br>
+        This allows me to reuse existing concepts and relationships without creating unnecessary local concepts.
+
+- title: "Define the RDF pattern"
+  status: "upcoming"
+  description: "
+      <ol>
+         <li>Determine how the selected concepts and relationships should be represented in RDF, including which entities are connected and how.</li>
+         <li>Create an RDF pattern using the selected ontology terms and identifiers.</li>
+         <li>Review the pattern to ensure it represents the intended meaning of your data and document any important modelling decisions.</li>
+      </ol>
+  "
+  step_ids:
+    - 15
+    - 16
+  examples:
+    - role: "Researcher"
+      description: |
+        Using the concepts selected in Step 2, I create an RDF pattern that connects a patient to a PATO-coded phenotypic sex value.<br><br>
+        Conceptually, the pattern looks like this:
+        <img src='../../assets/img/use-cases/make_data_machine_actionable/pattern.png' alt='RDF pattern for patient phenotypic sex: ?patient has rdf:type schema:Patient and is linked through RO:0002200 (has phenotype) to ?phenotypicSex, whose possible values from the codebook are PATO:0000383 (female) and PATO:0000384 (male)' style='max-width: 100%; height: auto; display: block; margin: 0.75rem 0;'>
+        This means that each patient can be linked directly to the appropriate PATO term using the has phenotype relationship.<br><br>
+        The pattern uses:
+        <ul>
+          <li>schema:Patient to represent the patient.</li>
+          <li>RO:0002200 to express the relationship.</li>
+          <li>PATO:0000383 or PATO:0000384 to represent the phenotypic sex value.</li>
+        </ul>
+        The pattern specifies the structure that the data should follow. It does not yet contain records for individual patients. The actual patient identifiers and values will come from the EDC data in Steps 4 and 5.<br><br>
+        <b>Modelling note.</b> In this example, we link patients directly to PATO-coded values, such as PATO:0000383 (female) and PATO:0000384 (male), without representing each patient's phenotype separately. Although PATO defines these terms as ontology classes, OWL 2 punning allows their identifiers to be also used as individual values, with the two interpretations kept separate. This provides a concise way to represent the coded values. An alternative is to represent each patient's phenotype separately, which may be useful when additional information about that phenotype needs to be recorded.<br><br>
+        For simplicity, this example focuses on RDF generation without considering OWL reasoning. Applying the Relations Ontology axioms to this simplified pattern may cause patients linked to the same PATO-coded value to be inferred as the same individual, because RO:0002201 (the inverse of RO:0002200) is a functional property. Representing each patient's phenotype as a separate resource and classifying it using the corresponding PATO class avoids this issue.
+
+- title: "Map your data to the RDF pattern"
+  status: "upcoming"
+  description: "
+      <ol>
+         <li>Use the RDF pattern defined in Step 3 as a guide for configuring the software that will transform your operational data into RDF.</li>
+         <li>Map the relevant fields and values from your source data to the corresponding concepts and relationships in the RDF pattern.</li>
+         <li>Configure the transformation software to generate RDF using these mappings, including rules for assigning consistent identifiers to the resources it creates.</li>
+      </ol>
+  "
+  step_ids:
+    - 19
+    - 20
+  tool_ids:
+    - ontotext-refine
+    - openrefine
+  examples:
+    - role: "Researcher"
+      description: |
+        For this example, I use Ontotext Refine to map my operational data to the RDF pattern defined in Step 3. Other tools, such as OpenRefine with the RDF Transform extension, can also be used. See <a href='../../metroline_steps/apply_metadata_model/'>Apply (meta)data model</a> and <a href='../../metroline_steps/transform_and_expose_fair_metadata/'>Transform and expose FAIR (meta)data</a> for further guidance on selecting suitable tools.<br><br>
+        However, the software does not yet know which fields in my EDC system correspond to which elements in the RDF pattern.<br><br>
+        To establish these connections, I create the following mappings:
+        <table>
+          <thead>
+            <tr><th>Operational data</th><th>RDF representation</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Patient record</td><td>Individual represented by the patient record, typed as schema:Patient</td></tr>
+            <tr><td>phenotypic_sex field</td><td>Field containing a PATO-coded value</td></tr>
+            <tr><td>Existing patient identifier (patient_id)</td><td>Used to identify the corresponding patient in RDF (e.g. ex:patient123)</td></tr>
+            <tr><td>PATO:0000383</td><td>RDF object representing female phenotypic sex</td></tr>
+            <tr><td>PATO:0000384</td><td>RDF object representing male phenotypic sex</td></tr>
+            <tr><td>Relationship between patient and phenotypic sex</td><td>RO:0002200 (has phenotype)</td></tr>
+          </tbody>
+        </table>
+        These mappings indicate to the transformation software which operational fields align with which RDF concepts and relationships.<br><br>
+        Using the Visual RDF Mapper in Ontotext Refine, I configure the mappings to construct a consistent RDF identifier for each patient from patient_id, assign the patient the type schema:Patient and use phenotypic_sex to link the patient to the corresponding PATO term through RO:0002200 (has phenotype).<br><br>
+        The software now has the information needed to populate the RDF pattern with actual patient data.
+
+- title: "Generate and verify the RDF"
+  status: "upcoming"
+  description: "
+      <ol>
+         <li>Use the configured transformation software to generate RDF from your operational data.</li>
+         <li>Check whether the generated RDF correctly represents the original data, including the identifiers, relationships and ontology-coded values.</li>
+         <li>Determine how the generated RDF will be stored or made available for further processing and querying, taking applicable access restrictions into account.</li>
+      </ol>
+  "
+  step_ids:
+    - 16
+    - 20
+  tool_ids:
+    - fair-data-point
+  examples:
+    - role: "Researcher"
+      description: |
+        My EDC system contains the following patient record:
+        <table>
+          <thead>
+            <tr><th>patient_id</th><th>phenotypic_sex</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>123</td><td>PATO:0000383</td></tr>
+          </tbody>
+        </table>
+        The transformation software uses the RDF pattern and mappings created in the previous steps to generate the following RDF in Turtle format:
+        <pre>
+        @prefix ex:     &lt;https://example.org/data/&gt; .
+        @prefix schema: &lt;https://schema.org/&gt; .
+        @prefix ro:     &lt;http://purl.obolibrary.org/obo/RO_&gt; .
+        @prefix pato:   &lt;http://purl.obolibrary.org/obo/PATO_&gt; .
+
+        ex:patient123
+            a schema:Patient ;
+            ro:0002200 pato:0000383 .
+        </pre>
+        This represents Patient 123 as an instance of the Schema.org Patient class and connects that patient to the PATO term for female phenotypic sex using the has phenotype relationship.<br><br>
+        If the original value were PATO:0000384, the generated RDF would instead refer to the PATO term for male phenotypic sex.<br><br>
+        I manually check that the generated RDF correctly represents the information in the original patient record. For larger datasets or more complex models, automated checks can be used to compare the generated RDF with the source data. SHACL can also be used to validate the generated RDF against predefined constraints. See <a href='../../metroline_steps/use_ontologies_in_the_model/'>Use ontologies in the model</a> for guidance on automated constraint validation.<br><br>
+        The resulting RDF can be stored in a triplestore and queried using SPARQL, subject to the relevant access conditions. To make the dataset discoverable, I can also publish descriptive metadata through a FAIR Data Point (FDP), linking to the system where the RDF data are stored.<br><br>
+        For demonstration purposes, RDF generated from synthetic patient data following this example can be published through a hosted service such as TriplyDB, allowing readers to explore and query the example data directly. See <a href='../../metroline_steps/transform_and_expose_fair_metadata/'>Transform and expose FAIR (meta)data</a> for further guidance on storing and exposing RDF data.
+
+- title: "Done. You have generated and verified machine-readable RDF"
+  status: "destination"
+  description: "You have generated RDF from your operational data using a consistent structure, with shared ontology terms describing their meaning and relationships. You have also verified that the generated RDF correctly represents the original data. The documented mappings can be reused to transform additional records, supporting automated interpretation, querying and interoperability."
+  examples:
+    - role: "Researcher"
+      description: "I have generated and verified RDF for a patient record from my EDC system. The RDF represents the patient as an instance of the Schema.org Patient class and links their phenotypic sex to the appropriate PATO term through the has phenotype relationship.<br><br>I can now use the same RDF pattern and mappings to transform additional patient records."
