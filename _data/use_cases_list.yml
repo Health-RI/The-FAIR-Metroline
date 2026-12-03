@@ -1,3 +1,10 @@
+- title: "Make existing patient data machine-actionable using a semantic model"
+  url: "use-cases/make_data_machine_actionable"
+  icon: "🕸️"
+  description: "I want to represent my existing patient data in RDF using reused semantic models and ontology terms, so software can interpret, query and combine it consistently."
+  type: "fair guidelines"
+  complexity: "High"
+  
 - title: "How to reuse an external dataset in a secure processing environment"
   url: "use-cases/reuse_external_dataset_spe"
   icon: "♻️"
