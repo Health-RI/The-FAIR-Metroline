@@ -8,7 +8,7 @@ Thank you for your interest in FAIR Metroline. If you have any questions, commen
 For all general questions or to contact the editorial team, please email [Mijke Jetten](mailto:mijke.jetten@health-ri.nl) or [Sander de Ridder](mailto:sander.deridder@health-ri.nl).
 
 ## Quick suggestion
-Have questions, suggestions or comments about a FAIR Metroline step? Use the form below to share your feedback with us.
+Have questions, suggestions or comments about a FAIR Metroline step, or a tool you would like to see in the tool catalogue? Use the form below to share your feedback with us. For a tool, include its name and website.
 
 _Note: If you previously opened this form without submitting it, Microsoft Forms may offer to resume the old draft. Choose “Create new draft” to start a fresh feedback form for this page._
 
@@ -31,9 +31,9 @@ _Note: If you previously opened this form without submitting it, Microsoft Forms
 
   document.getElementById("feedback-form").src = formUrl;
 
-  // clear the parameter from the address to make it look more pretty
+  // clear the parameter from the address to make it look more pretty (keep #quick-suggestion)
   if (params.has("src")) {
-    window.history.replaceState({}, "", window.location.pathname);
+    window.history.replaceState({}, "", window.location.pathname + window.location.hash);
   }
 </script>
 
