@@ -4,6 +4,8 @@ permalink: use-cases/ibisba_wur_fair_bioprocess_data
 redirect_from: /tool-scenarios/ibisba_wur_fair_bioprocess_data
 page_id: ibisba_wur_fair_bioprocess_data
 custom_js: metro-timeline
+# Hidden for now: not built, and left out of _data/use_cases_list.yml. Remove this line to show it again.
+published: false
 ---
 
 ## Background

@@ -1,13 +1,18 @@
 {%- comment -%}
   One tool card, used by the catalogue (search-tiles.html) and in guidance pages (show-tiles.html):
-  the shared navigation card with the tool's verified domains and life-cycle phases.
+  the shared navigation card with the tool's verified domains, life-cycle phases and FAIR principles.
 {%- endcomment -%}
 {%- assign t = include.tool -%}
 {%- assign tool_domains = nil -%}
 {%- if t.domain %}{%- assign tool_domains = t.domain | sort -%}{%- endif -%}
+{%- assign fair_codes = "" | split: "" -%}
+{%- for tag in site.data.fair_tags -%}
+  {%- if t.fair contains tag.name -%}{%- assign fair_codes = fair_codes | push: tag.code -%}{%- endif -%}
+{%- endfor -%}
 {%- capture card_meta %}
     {%- include tile-filtering/tag-group.html label="Domains" values=tool_domains badge="bg-primary" %}
     {%- include tile-filtering/tag-group.html label="Phases" values=t.phase badge="bg-secondary" %}
+    {%- include tile-filtering/fair-tags.html codes=fair_codes %}
 {%- endcapture %}
 {%- assign card_meta = card_meta | strip %}
 {%- include tile-filtering/navigation-card.html
