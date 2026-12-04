@@ -68,7 +68,6 @@ $tp-soft: #f8f9fa;
   cursor: help;
 
   &--local { background: #fbf1e6; color: #96531c; }
-  &--more { background: $tp-soft; color: $tp-muted; }
 }
 
 // Main button: "Open the tool" when the homepage opens the working tool, otherwise "Visit website"

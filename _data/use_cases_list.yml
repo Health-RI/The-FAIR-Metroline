@@ -1,7 +1,35 @@
-- title: "Evaluate FAIRness of your data"
+- title: "Make existing patient data machine-actionable using a semantic model"
+  url: "use-cases/make_data_machine_actionable"
+  icon: "🕸️"
+  description: "I want to represent my existing patient data in RDF using reused semantic models and ontology terms, so software can interpret, query and combine it consistently."
+  type: "fair guidelines"
+  complexity: "High"
+  
+- title: "How to reuse an external dataset in a secure processing environment"
+  url: "use-cases/reuse_external_dataset_spe"
+  icon: "♻️"
+  description: "I want to reuse a dataset collected by others, checking its suitability and access conditions and analysing it in a secure environment, so that I can answer my research question without new data collection."
+  type: "fair guidelines"
+  complexity: "Medium"
+
+- title: "How to standardise terminology in an existing dataset"
+  url: "use-cases/standardise_terminology_existing_dataset"
+  icon: "🏷️"
+  description: "I want to link unclear or inconsistent terms in an existing dataset I am responsible for to standard terms and identifiers, so others can interpret and reuse it consistently."
+  type: "fair guidelines"
+  complexity: "Medium"
+
+- title: "Make a dataset available for external use"
+  url: "use-cases/make_dataset_available_for_external_use"
+  icon: "📤"
+  description: "I want to make my existing dataset available so external researchers can find, understand and reuse it under appropriate access conditions."
+  type: "fair guidelines"
+  complexity: "Medium"
+
+- title: "How to evaluate the FAIRness of your data"
   url: "use-cases/evaluate_data_fairness"
   icon: "📊"
-  description: "Assess how well your data meets FAIR principles and identify areas for improvement using evaluation tools and frameworks."
+  description: "I want to assess how well my dataset aligns with the FAIR principles and find out which improvements are needed before I share or deposit it."
   type: "fair guidelines"
   complexity: "Low"
 
@@ -11,7 +39,6 @@
   description: "Register your dataset in a catalog with proper metadata to comply with data policies and enable discovery."
   type: "fair guidelines"
   complexity: "Medium"
-
 
 - title: "How to make a new dataset interoperable from the start"
   url: "use-cases/make_dataset_interoperable"
