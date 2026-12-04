@@ -85,18 +85,15 @@ description: "Overview of all FAIR Metroline steps, which you can filter by grou
   {% assign group_tags = step.group | split: "|" %}
   {% comment %}Steps covering all four letters are tagged FAIR only, so they show under the FAIR toggle but not under single-letter toggles. Others carry their lowercase letters (e.g. [A, R] gives "a r").{% endcomment %}
   {% if step.fair.size == 4 %}
-    {% assign fair_tags = "Covers all FAIR principles" | split: "|" %}
     {% assign fair_classes = "fair" %}
   {% else %}
-    {% capture fair_names %}{% for letter in step.fair %}{% case letter %}{% when "F" %}Findable{% when "A" %}Accessible{% when "I" %}Interoperable{% when "R" %}Reusable{% endcase %}{% unless forloop.last %}|{% endunless %}{% endfor %}{% endcapture %}
-    {% assign fair_tags = fair_names | split: "|" %}
     {% assign fair_classes = step.fair | join: " " | downcase %}
   {% endif %}
   <div class="col step" data-keywords="{{ keyword_classes | strip }}" data-expertise="{{ expertise_classes | strip }}" data-audience="{{ audience_classes | strip }}" data-group="{{ group_class | strip }}" data-fair="{{ fair_classes | strip }}">
     {% capture card_meta %}
       {% include tile-filtering/tag-group.html label="Audience" values=audience_tags badge="bg-primary" %}
       {% include tile-filtering/tag-group.html label="Group" values=group_tags badge="bg-secondary" %}
-      {% include tile-filtering/tag-group.html label="FAIR" values=fair_tags badge="bg-primary" %}
+      {% include tile-filtering/fair-tags.html codes=step.fair %}
     {% endcapture %}
     {% assign card_meta = card_meta | strip %}
     {% include tile-filtering/navigation-card.html
