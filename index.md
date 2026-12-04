@@ -66,7 +66,7 @@ page_id: main
 <div class="homepage-recent-use-cases mt-5">
   <h2 class="section-title">Recently added use cases</h2>
   <div class="use-case-cards-grid use-case-cards-compact">
-    {% assign use_cases = site.data.use_cases_list | slice: -2, 2 %}
+    {% assign use_cases = site.data.use_cases_list | sort: "added" | reverse | slice: 0, 2 %}
     {% for use_case in use_cases %}
     <a href="{{ use_case.url | relative_url }}" class="use-case-card">
       <div class="use-case-card-icon">{{ use_case.icon }}</div>
