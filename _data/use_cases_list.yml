@@ -55,6 +55,14 @@
   type: "fair guidelines"
   complexity: "Medium"
 
+- title: "How to harmonise datasets collected by different partners"
+  url: "use-cases/harmonise_datasets_different_partners"
+  added: 2026-11-19
+  icon: "🔗"
+  description: "I want to combine similar data collected by different partners, using shared definitions and documented transformations, so that we can analyse them together."
+  type: "fair guidelines"
+  complexity: "Medium"
+
 - title: "Make an existing dataset citable in a publication"
   url: "use-cases/make_dataset_citable"
   added: 2026-06-12
