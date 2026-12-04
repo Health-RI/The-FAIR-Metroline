@@ -28,7 +28,7 @@ page_id: main
       {% include section-icon.html icon="steps" %}
     </div>
     <div class="nav-card-title">FAIR Steps</div>
-    <p class="nav-card-description">Detailed step-by-step guidance on FAIR data, for data stewards and others who know the basics</p>
+    <p class="nav-card-description">Detailed step-by-step guidance on making data FAIR, for data stewards and others who know the basics</p>
   </a>
 </div>
 
@@ -43,7 +43,7 @@ page_id: main
 </div>
 
 <div class="homepage-recent-use-cases mt-5">
-  <h2 class="section-title">Recently Added Use Cases</h2>
+  <h2 class="section-title">Recently added use cases</h2>
   <div class="use-case-cards-grid use-case-cards-compact">
     {% assign use_cases = site.data.use_cases_list | slice: -2, 2 %}
     {% for use_case in use_cases %}
