@@ -36,7 +36,7 @@ description: "Overview of all FAIR Metroline steps, which you can filter by grou
 {% assign audience_options = "Data holder|Data user" | split: "|" %}
 
 {% capture intro %}Each step explains why it matters, how to do it, which expertise you need and, for most steps, which tools can help. Filter the steps below, or follow a <a href="{{ '/fair_metroline_use_cases' | relative_url }}">use case</a> for a ready-made route. New to FAIR? Start with the <a href="{{ '/fair_basics' | relative_url }}">Introduction to FAIR</a>.{% endcapture %}
-{% include page-intro.html icon="steps" lead="Detailed step-by-step guidance on making data FAIR, for data stewards and others who already know the FAIR principles." text=intro %}
+{% include page-intro.html lead="Detailed step-by-step guidance on making data FAIR, for data stewards and others who already know the FAIR principles." text=intro %}
 
 <div class="steps-filters my-4">
   <div class="row g-3 row-cols-1 row-cols-lg-2">
@@ -94,8 +94,6 @@ description: "Overview of all FAIR Metroline steps, which you can filter by grou
   {% endif %}
   <div class="col step" data-keywords="{{ keyword_classes | strip }}" data-expertise="{{ expertise_classes | strip }}" data-audience="{{ audience_classes | strip }}" data-group="{{ group_class | strip }}" data-fair="{{ fair_classes | strip }}">
     {% capture card_meta %}
-      {% include tile-filtering/tag-group.html label="Keywords" values=step.keywords badge="bg-primary" %}
-      {% include tile-filtering/tag-group.html label="Expertise" values=step.expertise_required badge="bg-secondary" %}
       {% include tile-filtering/tag-group.html label="Audience" values=audience_tags badge="bg-primary" %}
       {% include tile-filtering/tag-group.html label="Group" values=group_tags badge="bg-secondary" %}
       {% include tile-filtering/tag-group.html label="FAIR" values=fair_tags badge="bg-primary" %}

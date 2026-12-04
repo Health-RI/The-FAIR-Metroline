@@ -42,6 +42,27 @@ page_id: main
   </div>
 </div>
 
+<div class="homepage-fair-tools mt-5">
+  <h2 class="section-title">Tools that support FAIR data</h2>
+  {%- assign tools = site.pages | where: "type", "tool" %}
+  {%- assign catalogue = "/toolassemblies/tool_selection" | relative_url %}
+  {%- comment %} chips only for verified FAIR tags; until there are any, just the link {% endcomment %}
+  {%- assign fair_tagged = tools | where_exp: "t", "t.fair" %}
+  {%- if fair_tagged.size == 0 %}
+  <p class="fair-tools-intro">Browse the <a href="{{ catalogue }}">{{ tools.size }} tools</a> in the tool catalogue.</p>
+  {%- else %}
+  <p class="fair-tools-intro">Browse <a href="{{ catalogue }}">{{ tools.size }} tools</a> by the FAIR principle they help with:</p>
+  <ul class="fair-chips">
+    {%- for tag in site.data.fair_tags %}
+    {%- assign tagged = tools | where_exp: "t", "t.fair contains tag.name" %}
+    {%- if tagged.size > 0 %}
+    <li><a class="fair-chip" href="{{ catalogue }}?fair={{ tag.name | slugify }}" title="{{ tag.text }}"><span class="fair-chip-badge fair-chip-badge--{{ tag.code }}" aria-hidden="true">{% if tag.code == "planning" %}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>{% else %}{{ tag.code }}{% endif %}</span>{{ tag.short | default: tag.name }} <span class="fair-chip-count">{{ tagged.size }}</span></a></li>
+    {%- endif %}
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+</div>
+
 <div class="homepage-recent-use-cases mt-5">
   <h2 class="section-title">Recently added use cases</h2>
   <div class="use-case-cards-grid use-case-cards-compact">
@@ -62,27 +83,6 @@ page_id: main
     </a>
     {% endfor %}
   </div>
-</div>
-
-<div class="homepage-fair-tools mt-5">
-  <h2 class="section-title">Tools that support FAIR data</h2>
-  {%- assign tools = site.pages | where: "type", "tool" %}
-  {%- assign catalogue = "/toolassemblies/tool_selection" | relative_url %}
-  {%- comment %} chips only for verified FAIR tags; until there are any, just the link {% endcomment %}
-  {%- assign fair_tagged = tools | where_exp: "t", "t.fair" %}
-  {%- if fair_tagged.size == 0 %}
-  <p class="fair-tools-intro">Browse the <a href="{{ catalogue }}">{{ tools.size }} tools</a> in the tool catalogue.</p>
-  {%- else %}
-  <p class="fair-tools-intro">Browse <a href="{{ catalogue }}">{{ tools.size }} tools</a> by the FAIR principle they help with:</p>
-  <ul class="fair-chips">
-    {%- for tag in site.data.fair_tags %}
-    {%- assign tagged = tools | where_exp: "t", "t.fair contains tag.name" %}
-    {%- if tagged.size > 0 %}
-    <li><a class="fair-chip" href="{{ catalogue }}?fair={{ tag.name | slugify }}" title="{{ tag.text }}"><span class="fair-chip-badge fair-chip-badge--{{ tag.code }}" aria-hidden="true">{% if tag.code == "planning" %}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>{% else %}{{ tag.code }}{% endif %}</span>{{ tag.short | default: tag.name }} <span class="fair-chip-count">{{ tagged.size }}</span></a></li>
-    {%- endif %}
-    {%- endfor %}
-  </ul>
-  {%- endif %}
 </div>
 
 <div class="text-center mt-4 mb-3">
