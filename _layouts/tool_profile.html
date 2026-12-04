@@ -241,3 +241,14 @@ layout: page
   </div>
 </section>
 {% endif %}
+
+{% comment %} ===== FEEDBACK: the quick suggestion form on the contact page, with this tool filled in as the page ===== {% endcomment %}
+<aside class="tp-feedback">
+  <div>
+    <h2>Something missing or out of date?</h2>
+    <p>Help us keep this page accurate. Suggest a fix or an addition for {{ page.title }}, for example a better description, a missing link or an organisation that uses it.</p>
+  </div>
+  <a class="btn btn-primary" href="{{ '/contact' | relative_url }}?src={{ 'Tool: ' | append: page.title | url_encode }}#quick-suggestion">
+    <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Suggest a fix
+  </a>
+</aside>
