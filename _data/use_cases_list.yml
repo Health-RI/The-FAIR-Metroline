@@ -1,5 +1,7 @@
+# Use cases, newest first. added: the date the use case was published; the homepage shows the two most recent.
 - title: "Make existing patient data machine-actionable using a semantic model"
   url: "use-cases/make_data_machine_actionable"
+  added: 2026-12-01
   icon: "🕸️"
   description: "I want to represent my existing patient data in RDF using reused semantic models and ontology terms, so software can interpret, query and combine it consistently."
   type: "fair guidelines"
@@ -7,6 +9,7 @@
   
 - title: "How to reuse an external dataset in a secure processing environment"
   url: "use-cases/reuse_external_dataset_spe"
+  added: 2026-11-27
   icon: "♻️"
   description: "I want to reuse a dataset collected by others, checking its suitability and access conditions and analysing it in a secure environment, so that I can answer my research question without new data collection."
   type: "fair guidelines"
@@ -14,6 +17,7 @@
 
 - title: "How to standardise terminology in an existing dataset"
   url: "use-cases/standardise_terminology_existing_dataset"
+  added: 2026-11-26
   icon: "🏷️"
   description: "I want to link unclear or inconsistent terms in an existing dataset I am responsible for to standard terms and identifiers, so others can interpret and reuse it consistently."
   type: "fair guidelines"
@@ -21,6 +25,7 @@
 
 - title: "Make a dataset available for external use"
   url: "use-cases/make_dataset_available_for_external_use"
+  added: 2026-11-03
   icon: "📤"
   description: "I want to make my existing dataset available so external researchers can find, understand and reuse it under appropriate access conditions."
   type: "fair guidelines"
@@ -28,6 +33,7 @@
 
 - title: "How to evaluate the FAIRness of your data"
   url: "use-cases/evaluate_data_fairness"
+  added: 2025-06-19
   icon: "📊"
   description: "I want to assess how well my dataset aligns with the FAIR principles and find out which improvements are needed before I share or deposit it."
   type: "fair guidelines"
@@ -35,6 +41,7 @@
 
 - title: "Make an existing dataset findable in a catalogue"
   url: "use-cases/make_dataset_findable"
+  added: 2025-11-10
   icon: "🔍"
   description: "Register your dataset in a catalog with proper metadata to comply with data policies and enable discovery."
   type: "fair guidelines"
@@ -42,6 +49,7 @@
 
 - title: "How to make a new dataset interoperable from the start"
   url: "use-cases/make_dataset_interoperable"
+  added: 2025-11-10
   icon: "🧩"
   description: "I want to design my new dataset so it is interoperable from the start, including alignment to existing standards or reference datasets."
   type: "fair guidelines"
@@ -49,14 +57,17 @@
 
 - title: "Make an existing dataset citable in a publication"
   url: "use-cases/make_dataset_citable"
+  added: 2026-06-12
   icon: "📑"
   description: "I want to make the dataset underlying my publication citable, while meeting journal requirements and respecting institutional policies and any restrictions on data access."
   type: "fair guidelines"
   complexity: "Medium"
 
-- title: "How can we connect equipment data, metadata and repositories?"
-  url: "use-cases/ibisba_wur_fair_bioprocess_data"
-  icon: "🧪"
-  description: "Illustrative WUR/IBISBA-style use case showing how equipment data, structured metadata and research assets could move from LEAF and FAIR Data Station into FAIRDOM-SEEK."
-  type: "analysis"
-  complexity: "Medium"
+# Hidden for now (page has published: false); uncomment to show it again.
+# - title: "How can we connect equipment data, metadata and repositories?"
+#   url: "use-cases/ibisba_wur_fair_bioprocess_data"
+#   added: 2026-06-29
+#   icon: "🧪"
+#   description: "Illustrative WUR/IBISBA-style use case showing how equipment data, structured metadata and research assets could move from LEAF and FAIR Data Station into FAIRDOM-SEEK."
+#   type: "analysis"
+#   complexity: "Medium"

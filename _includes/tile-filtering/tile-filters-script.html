@@ -143,5 +143,22 @@
         if (hasUrlFilters) {
             applyTileFilters();
         }
+
+        // "More filters" panel (#advanced-filters): show how many of its filters are set, and open it when the URL sets one
+        const panel = document.getElementById("advanced-filters");
+        const badge = document.getElementById("advanced-filter-count");
+        if (panel && badge) {
+            const updateAdvancedCount = function () {
+                const count = Array.from(panel.querySelectorAll(".tile-filter-control")).filter(function (s) { return s.value; }).length;
+                badge.textContent = count;
+                badge.classList.toggle("d-none", count === 0);
+                return count;
+            };
+            panel.addEventListener("change", updateAdvancedCount);
+            panel.addEventListener("click", updateAdvancedCount);
+            if (updateAdvancedCount() > 0) {
+                bootstrap.Collapse.getOrCreateInstance(panel, { toggle: false }).show();
+            }
+        }
     });
 </script>

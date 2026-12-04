@@ -7,4 +7,7 @@ toc: false
 redirect_from: [/cbioportal, /slide-score, /oncoanalyser]
 ---
 
+{% capture intro %}Each tool page shows what the tool does, how it helps your data and who already uses it. Filter by FAIR principle, domain or phase, or search by name.{% endcapture %}
+{% include page-intro.html lead="A selection of tools that help make your data FAIR and improve its quality." text=intro %}
+
 {% include toolassemblies/search-tiles.html %}

@@ -35,7 +35,10 @@ description: "Overview of all FAIR Metroline steps, which you can filter by grou
 {% assign allgroups = allgroups | split: ", " | uniq %}
 {% assign audience_options = "Data holder|Data user" | split: "|" %}
 
-<div class="steps-filters my-4">
+{% capture intro %}Each step explains why it matters, how to do it, which expertise you need and, for most steps, which tools can help. Browse and filter the steps from A to Z below, or follow a <a href="{{ '/fair_metroline_use_cases' | relative_url }}">use case</a> to go through them in order for your FAIRification goal. <br/> New to FAIR? Start with the <a href="{{ '/fair_basics' | relative_url }}">Introduction to FAIR</a>.{% endcapture %}
+{% include page-intro.html lead="Detailed step-by-step guidance on making data FAIR, for data stewards and others who already know the FAIR principles." text=intro %}
+
+<div class="tile-filters my-4">
   <div class="row g-3 row-cols-1 row-cols-lg-2">
     <div class="col">
       <div class="input-group">
@@ -49,9 +52,9 @@ description: "Overview of all FAIR Metroline steps, which you can filter by grou
     {% include tile-filtering/tile-filter-select.html id="group-input" key="group" label="Group" all_label="All groups" clear_label="group" options=allgroups %}
   </div>
 
-  <div class="steps-filters-bar">
+  <div class="tile-filters-bar">
     {% include tile-filtering/tile-filter-toggles.html id="fair-input" label="Filter on FAIR" %}
-    <button class="btn btn-outline-primary btn-sm steps-filters-more" type="button" data-bs-toggle="collapse" data-bs-target="#advanced-filters" aria-expanded="false" aria-controls="advanced-filters">
+    <button class="btn btn-outline-primary btn-sm tile-filters-more" type="button" data-bs-toggle="collapse" data-bs-target="#advanced-filters" aria-expanded="false" aria-controls="advanced-filters">
       <i class="fa-solid fa-sliders"></i> More filters <span class="badge rounded-pill bg-primary d-none" id="advanced-filter-count"></span>
     </button>
   </div>
@@ -65,8 +68,9 @@ description: "Overview of all FAIR Metroline steps, which you can filter by grou
   </div>
 </div>
 
+{% assign sorted_steps = site.data.metroline_steps | sort_natural: "title" %}
 <div class="steps row row-cols-1 row-cols-md-2 g-4 mb-5 navigation-tiles">
-{% for step in site.data.metroline_steps %}
+{% for step in sorted_steps %}
   {% capture keyword_classes %}{% for keyword in step.keywords %}{{ keyword | slugify }} {% endfor %}{% endcapture %}
   {% capture expertise_classes %}{% for expertise in step.expertise_required %}{{ expertise | slugify }} {% endfor %}{% endcapture %}
   {% capture audience_classes %}{% if step.audience.data_holder %}data-holder {% endif %}{% if step.audience.data_user %}data-user {% endif %}{% endcapture %}
@@ -82,20 +86,15 @@ description: "Overview of all FAIR Metroline steps, which you can filter by grou
   {% assign group_tags = step.group | split: "|" %}
   {% comment %}Steps covering all four letters are tagged FAIR only, so they show under the FAIR toggle but not under single-letter toggles. Others carry their lowercase letters (e.g. [A, R] gives "a r").{% endcomment %}
   {% if step.fair.size == 4 %}
-    {% assign fair_tags = "Covers all FAIR principles" | split: "|" %}
     {% assign fair_classes = "fair" %}
   {% else %}
-    {% capture fair_names %}{% for letter in step.fair %}{% case letter %}{% when "F" %}Findable{% when "A" %}Accessible{% when "I" %}Interoperable{% when "R" %}Reusable{% endcase %}{% unless forloop.last %}|{% endunless %}{% endfor %}{% endcapture %}
-    {% assign fair_tags = fair_names | split: "|" %}
     {% assign fair_classes = step.fair | join: " " | downcase %}
   {% endif %}
   <div class="col step" data-keywords="{{ keyword_classes | strip }}" data-expertise="{{ expertise_classes | strip }}" data-audience="{{ audience_classes | strip }}" data-group="{{ group_class | strip }}" data-fair="{{ fair_classes | strip }}">
     {% capture card_meta %}
-      {% include tile-filtering/tag-group.html label="Keywords" values=step.keywords badge="bg-primary" %}
-      {% include tile-filtering/tag-group.html label="Expertise" values=step.expertise_required badge="bg-secondary" %}
       {% include tile-filtering/tag-group.html label="Audience" values=audience_tags badge="bg-primary" %}
       {% include tile-filtering/tag-group.html label="Group" values=group_tags badge="bg-secondary" %}
-      {% include tile-filtering/tag-group.html label="FAIR" values=fair_tags badge="bg-primary" %}
+      {% include tile-filtering/fair-tags.html codes=step.fair %}
     {% endcapture %}
     {% assign card_meta = card_meta | strip %}
     {% include tile-filtering/navigation-card.html
@@ -111,21 +110,3 @@ description: "Overview of all FAIR Metroline steps, which you can filter by grou
 </div>
 
 {% include tile-filtering/tile-filters-script.html %}
-<script type="text/javascript">
-  // Show how many advanced filters are set, and open the panel when the URL already sets one
-  $(document).ready(function () {
-    const panel = document.getElementById("advanced-filters");
-    const badge = document.getElementById("advanced-filter-count");
-    function updateAdvancedCount() {
-      const count = Array.from(panel.querySelectorAll(".tile-filter-control")).filter(function (s) { return s.value; }).length;
-      badge.textContent = count;
-      badge.classList.toggle("d-none", count === 0);
-      return count;
-    }
-    panel.addEventListener("change", updateAdvancedCount);
-    panel.addEventListener("click", updateAdvancedCount);
-    if (updateAdvancedCount() > 0) {
-      bootstrap.Collapse.getOrCreateInstance(panel, { toggle: false }).show();
-    }
-  });
-</script>

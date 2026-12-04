@@ -72,6 +72,7 @@ TOOL_IDS = {"Sextans-Suite": "sextans-suite"}
 LEFT_OUT = {"sextans-suite"}                                              # not in the catalogue for now
 CHANGES = {   # tool id -> {field: verified value instead of the sheet's}; "links.<name>" for a link field
     "yasgui": {"logo": "https://avatars.githubusercontent.com/u/7573184?v=4"},
+    "fair-checker": {"logo": "https://fair-checker.france-bioinformatique.fr/static/images/logo-FAIR-Checker.png"},   # the sheet's ifb-elixir.fr logo URL is unavailable
     "topbraid-shacl-api": {"logo": "https://media.licdn.com/dms/image/v2/C4E0BAQGZbqII1tkEEQ/company-logo_200_200/company-logo_200_200/0/1662058039652/topquadrant_logo?e=2147483647&v=beta&t=KLfeEeC2EBFwWu7O5XPB5KSR3o7mxcsE5Zt-JBrDtO4"},
     # OpenRefine runs on your own computer (in your browser) and is not offered online: openrefine.org is the
     # project website, and the web, plug-in and workbench types misled; SPARQL only comes with extensions
