@@ -586,7 +586,7 @@
     other:
       - {kind: Download, url: "https://github.com/IFB-ElixirFr/FAIR-checker/releases"}
       - {kind: Report an issue, url: "https://github.com/IFB-ElixirFr/FAIR-checker/issues"}
-  logo: "https://www.ifb-elixir.fr/wp-content/uploads/2026/01/Fair-checker.png"
+  logo: "https://fair-checker.france-bioinformatique.fr/static/images/logo-FAIR-Checker.png"
   keywords: [ontology, Bioschemas]
   pending:   # not verified yet: hidden on the live site, shown with ?unverified=1
     maturity: Emerging
