@@ -1,6 +1,6 @@
 {%- comment -%}
   FAIR row on a navigation card (FAIR steps and tool catalogue): one circle per principle in the FAIR letter colours
-  of the homepage chips, with the principle's name as tooltip.
+  of the homepage chips, with the principle's name as tooltip. Assessment & planning shows as a pill with its full name.
   When all four letters are present they show as one "FAIR" pill, like the FAIR toggle of the steps filter.
   Parameter: codes, a list of F, A, I, R and/or planning (codes from _data/fair_tags.yml).
 {%- endcomment -%}
@@ -17,7 +17,11 @@
         {%- for tag in site.data.fair_tags %}
         {%- unless codes contains tag.code %}{% continue %}{% endunless %}
         {%- if all_four and tag.code != "planning" %}{% continue %}{% endif %}
-        <span class="fair-tag-letter fair-tag-letter--{{ tag.code }}" title="{{ tag.name }}" aria-label="{{ tag.name }}" role="img">{% if tag.code == "planning" %}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>{% else %}{{ tag.code }}{% endif %}</span>
+        {%- if tag.code == "planning" %}
+        <span class="fair-tag-planning" title="{{ tag.text }}"><span class="fair-tag-letter fair-tag-letter--planning" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>{{ tag.short | default: tag.name }}</span>
+        {%- else %}
+        <span class="fair-tag-letter fair-tag-letter--{{ tag.code }}" title="{{ tag.name }}" aria-label="{{ tag.name }}" role="img">{{ tag.code }}</span>
+        {%- endif %}
         {%- endfor %}
     </div>
 </div>

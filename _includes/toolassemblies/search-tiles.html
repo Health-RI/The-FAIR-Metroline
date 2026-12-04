@@ -1,8 +1,8 @@
 {%- comment -%}
-  Tool catalogue (pages/toolassemblies/tool_selection.md): a card per tool page, filters for FAIR principle,
-  domain, life-cycle phase and institute, and a search box. Cards and filters use verified values only; a filter
+  Tool catalogue (pages/toolassemblies/tool_selection.md): a card per tool page, a search box, a domain filter,
+  FAIR principle toggles and, under "More filters", life-cycle phase and institute. Cards and filters use verified values only; a filter
   is shown only when at least one tool has a value for it. Filters can be set from the URL, for example
-  ?fair=findable&domain=clinical-research&phase=collect&institute=umcg. Filters, cards and the filter script are the shared
+  ?fair=findable,reusable&domain=clinical-research&phase=collect&institute=umcg. Filters, cards and the filter script are the shared
   _includes/tile-filtering components.
 {%- endcomment -%}
 {%- assign tools = site.pages | where: "type", "tool" | sort_natural: "title" -%}
@@ -26,26 +26,41 @@
   {%- if used_phases contains stage.name -%}{%- assign all_phases = all_phases | push: stage.name -%}{%- endif -%}
 {%- endfor -%}
 
-<div class="row g-4 row-cols-1 row-cols-md-2 my-4">
-  {%- if all_fair.size > 0 %}
-  {% include tile-filtering/tile-filter-select.html id="fair-input" key="fair" param="fair" label="Filter by FAIR" all_label="All FAIR principles" clear_label="FAIR" options=all_fair %}
-  {%- endif %}
-  {%- if all_domains.size > 0 %}
-  {% include tile-filtering/tile-filter-select.html id="domains-input" key="domains" param="domain" label="Filter by domain" all_label="All domains" clear_label="domains" options=all_domains %}
-  {%- endif %}
-  {%- if all_phases.size > 0 %}
-  {% include tile-filtering/tile-filter-select.html id="phases-input" key="phases" param="phase" label="Filter by phase" all_label="All phases" clear_label="phases" options=all_phases %}
-  {%- endif %}
-  {%- if all_institutes.size > 0 %}
-  {% include tile-filtering/tile-filter-select.html id="institutes-input" key="institutes" param="institute" label="Filter by institute" all_label="All institutes" clear_label="institutes" options=all_institutes %}
-  {%- endif %}
-  <div class="col">
-    <div class="input-group">
-      <span class="input-group-text" id="search-label-tiles"><i class="fa-solid fa-magnifying-glass"></i></span>
-      <input type="text" id="title-search" class="form-control tile-search-control" onkeyup="applyTileFilters();" placeholder="Search titles and descriptions..." aria-label="Search tools" aria-describedby="search-label-tiles">
-      <button class="btn btn-primary" title="Clear the search" type="button" id="clearsearch">
-        <i class="fa-solid fa-backspace"></i>
-      </button>
+<div class="tile-filters my-4">
+  <div class="row g-3 row-cols-1 row-cols-lg-2">
+    <div class="col">
+      <div class="input-group">
+        <span class="input-group-text" id="search-label-tiles"><i class="fa-solid fa-magnifying-glass"></i></span>
+        <input type="text" id="title-search" class="form-control tile-search-control" onkeyup="applyTileFilters();" placeholder="Search tools" aria-label="Search tools" aria-describedby="search-label-tiles">
+        <button class="btn btn-primary" title="Clear the search" type="button" id="clearsearch">
+          <i class="fa-solid fa-backspace"></i>
+        </button>
+      </div>
+    </div>
+    {%- if all_domains.size > 0 %}
+    {% include tile-filtering/tile-filter-select.html id="domains-input" key="domains" param="domain" label="Domain" all_label="All domains" clear_label="domain" options=all_domains %}
+    {%- endif %}
+  </div>
+
+  <div class="tile-filters-bar">
+    {%- if all_fair.size > 0 %}
+    {% include tile-filtering/tile-filter-toggles.html id="fair-input" label="Filter on FAIR" tools=true %}
+    {%- else %}
+    <span></span>
+    {%- endif %}
+    <button class="btn btn-outline-primary btn-sm tile-filters-more" type="button" data-bs-toggle="collapse" data-bs-target="#advanced-filters" aria-expanded="false" aria-controls="advanced-filters">
+      <i class="fa-solid fa-sliders"></i> More filters <span class="badge rounded-pill bg-primary d-none" id="advanced-filter-count"></span>
+    </button>
+  </div>
+
+  <div class="collapse" id="advanced-filters">
+    <div class="row g-3 row-cols-1 row-cols-md-2 pt-3">
+      {%- if all_phases.size > 0 %}
+      {% include tile-filtering/tile-filter-select.html id="phases-input" key="phases" param="phase" label="Phase" all_label="All phases" clear_label="phase" options=all_phases %}
+      {%- endif %}
+      {%- if all_institutes.size > 0 %}
+      {% include tile-filtering/tile-filter-select.html id="institutes-input" key="institutes" param="institute" label="Institute" all_label="All institutes" clear_label="institute" options=all_institutes %}
+      {%- endif %}
     </div>
   </div>
 </div>

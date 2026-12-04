@@ -224,7 +224,10 @@
   }
 }
 
-// FAIR principle toggle filter ("F A I R | FAIR")
+// FAIR principle toggle filter (_includes/tile-filtering/tile-filter-toggles.html):
+// "F A I R | FAIR" on the FAIR steps, "F A I R | Assessment & planning" in the tool catalogue
+$fair-toggle-colors: map-merge($fair-colors, (planning: $fair-planning-color));
+
 .tile-filter-toggle-row {
   display: flex;
   flex-wrap: wrap;
@@ -292,9 +295,9 @@
     }
   }
 
-  // FAIR letters in the homepage chip colours (see $fair-colors)
-  @each $letter, $color in $fair-colors {
-    .tile-filter-toggle--#{$letter} {
+  // FAIR letters and planning in the homepage chip colours
+  @each $code, $color in $fair-toggle-colors {
+    .tile-filter-toggle--#{$code} {
       border-color: rgba($color, 0.35);
       background-color: rgba($color, 0.06);
       color: $color;
@@ -313,6 +316,16 @@
     }
   }
 
+  .tile-filter-toggle--planning {
+    gap: 0.35rem;
+    letter-spacing: 0;
+
+    svg {
+      width: 0.85rem;
+      height: 0.85rem;
+    }
+  }
+
   .tile-filter-toggle-divider {
     align-self: stretch;
     width: 1.5px;
@@ -322,8 +335,32 @@
   }
 }
 
-// Filter header on the FAIR Metroline steps overview
-.steps-filters-bar {
+// Filter header on the FAIR Metroline steps and tool catalogue overviews: a soft card in the theme colours
+.tile-filters {
+  padding: 1.25rem 1.5rem;
+  background: linear-gradient(135deg, rgba($primary, 0.06), rgba($link-color, 0.03));
+  border: 1px solid rgba($primary, 0.12);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba($primary, 0.06);
+
+  .form-control,
+  .form-select {
+    background-color: #fff;
+  }
+
+  #advanced-filters > .row {
+    margin-top: 0.75rem;
+    border-top: 1px dashed rgba($primary, 0.2);
+  }
+}
+
+@media (max-width: 576px) {
+  .tile-filters {
+    padding: 1rem;
+  }
+}
+
+.tile-filters-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -331,7 +368,7 @@
   gap: 0.75rem;
   margin-top: 1rem;
 
-  .steps-filters-more {
+  .tile-filters-more {
     border-radius: 999px;
     padding-inline: 0.9rem;
 
@@ -373,6 +410,19 @@
     width: 0.85rem;
     height: 0.85rem;
   }
+}
+
+.fair-tag-planning {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0 0.7rem 0 0;
+  border-radius: 999px;
+  background: rgba($fair-planning-color, 0.1);
+  color: $fair-planning-color;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: help;
 }
 
 .fair-tag-letter--all {

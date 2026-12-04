@@ -38,7 +38,7 @@ description: "Overview of all FAIR Metroline steps, which you can filter by grou
 {% capture intro %}Each step explains why it matters, how to do it, which expertise you need and, for most steps, which tools can help. Filter the steps below, or follow a <a href="{{ '/fair_metroline_use_cases' | relative_url }}">use case</a> for a ready-made route. New to FAIR? Start with the <a href="{{ '/fair_basics' | relative_url }}">Introduction to FAIR</a>.{% endcapture %}
 {% include page-intro.html lead="Detailed step-by-step guidance on making data FAIR, for data stewards and others who already know the FAIR principles." text=intro %}
 
-<div class="steps-filters my-4">
+<div class="tile-filters my-4">
   <div class="row g-3 row-cols-1 row-cols-lg-2">
     <div class="col">
       <div class="input-group">
@@ -52,9 +52,9 @@ description: "Overview of all FAIR Metroline steps, which you can filter by grou
     {% include tile-filtering/tile-filter-select.html id="group-input" key="group" label="Group" all_label="All groups" clear_label="group" options=allgroups %}
   </div>
 
-  <div class="steps-filters-bar">
+  <div class="tile-filters-bar">
     {% include tile-filtering/tile-filter-toggles.html id="fair-input" label="Filter on FAIR" %}
-    <button class="btn btn-outline-primary btn-sm steps-filters-more" type="button" data-bs-toggle="collapse" data-bs-target="#advanced-filters" aria-expanded="false" aria-controls="advanced-filters">
+    <button class="btn btn-outline-primary btn-sm tile-filters-more" type="button" data-bs-toggle="collapse" data-bs-target="#advanced-filters" aria-expanded="false" aria-controls="advanced-filters">
       <i class="fa-solid fa-sliders"></i> More filters <span class="badge rounded-pill bg-primary d-none" id="advanced-filter-count"></span>
     </button>
   </div>
@@ -109,21 +109,3 @@ description: "Overview of all FAIR Metroline steps, which you can filter by grou
 </div>
 
 {% include tile-filtering/tile-filters-script.html %}
-<script type="text/javascript">
-  // Show how many advanced filters are set, and open the panel when the URL already sets one
-  $(document).ready(function () {
-    const panel = document.getElementById("advanced-filters");
-    const badge = document.getElementById("advanced-filter-count");
-    function updateAdvancedCount() {
-      const count = Array.from(panel.querySelectorAll(".tile-filter-control")).filter(function (s) { return s.value; }).length;
-      badge.textContent = count;
-      badge.classList.toggle("d-none", count === 0);
-      return count;
-    }
-    panel.addEventListener("change", updateAdvancedCount);
-    panel.addEventListener("click", updateAdvancedCount);
-    if (updateAdvancedCount() > 0) {
-      bootstrap.Collapse.getOrCreateInstance(panel, { toggle: false }).show();
-    }
-  });
-</script>
