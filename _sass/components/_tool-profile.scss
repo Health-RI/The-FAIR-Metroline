@@ -409,3 +409,43 @@ html.show-unverified .tp-on-pending {
 
   html.show-unverified & { outline: none; }
 }
+
+// Feedback box at the bottom of a tool page, in the same soft card as the overview filters (.tile-filters)
+.tp-feedback {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  margin: 2.5rem 0 1rem;
+  padding: 1.25rem 1.5rem;
+  background: linear-gradient(135deg, rgba($primary, 0.06), rgba($link-color, 0.03));
+  border: 1px solid rgba($primary, 0.12);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba($primary, 0.06);
+
+  > div {
+    flex: 1 1 22rem;
+  }
+
+  #main & h2 {   // #main to override the theme's heading margin (#main h2)
+    margin: 0 0 0.35rem;
+    font-size: 1.15rem;
+    color: $primary;
+  }
+
+  p {
+    margin: 0;
+    color: $secondary;
+  }
+
+  .btn {
+    flex: none;
+    border-radius: 999px;
+    padding-inline: 1.1rem;
+
+    i {
+      margin-right: 0.35rem;
+    }
+  }
+}
