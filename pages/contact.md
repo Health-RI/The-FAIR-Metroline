@@ -31,7 +31,17 @@ _Note: If you previously opened this form without submitting it, Microsoft Forms
 
   document.getElementById("feedback-form").src = formUrl;
 
-  // clear the parameter from the address to make it look more pretty (keep #quick-suggestion)
+  // The form focuses its first field when it loads, which scrolls the page down to it. Only feedback links
+  // (#quick-suggestion) should land on the form, so otherwise stay at the top until the visitor does something.
+  if (window.location.hash !== "#quick-suggestion") {
+    const keepTop = () => window.scrollTo(0, 0);
+    window.addEventListener("scroll", keepTop);
+    for (const type of ["wheel", "touchstart", "keydown", "mousedown"]) {
+      window.addEventListener(type, () => window.removeEventListener("scroll", keepTop), { once: true, passive: true });
+    }
+  }
+
+  // clear the parameter from the address to make it look more pretty, keeping #quick-suggestion for the feedback links
   if (params.has("src")) {
     window.history.replaceState({}, "", window.location.pathname + window.location.hash);
   }
