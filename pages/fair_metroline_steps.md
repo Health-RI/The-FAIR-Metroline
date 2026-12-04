@@ -35,7 +35,7 @@ description: "Overview of all FAIR Metroline steps, which you can filter by grou
 {% assign allgroups = allgroups | split: ", " | uniq %}
 {% assign audience_options = "Data holder|Data user" | split: "|" %}
 
-{% capture intro %}Each step explains why it matters, how to do it, which expertise you need and, for most steps, which tools can help. Filter the steps below, or follow a <a href="{{ '/fair_metroline_use_cases' | relative_url }}">use case</a> for a ready-made route. New to FAIR? Start with the <a href="{{ '/fair_basics' | relative_url }}">Introduction to FAIR</a>.{% endcapture %}
+{% capture intro %}Each step explains why it matters, how to do it, which expertise you need and, for most steps, which tools can help. Browse and filter the steps from A to Z below, or follow a <a href="{{ '/fair_metroline_use_cases' | relative_url }}">use case</a> to go through them in order for your FAIRification goal. <br/> New to FAIR? Start with the <a href="{{ '/fair_basics' | relative_url }}">Introduction to FAIR</a>.{% endcapture %}
 {% include page-intro.html lead="Detailed step-by-step guidance on making data FAIR, for data stewards and others who already know the FAIR principles." text=intro %}
 
 <div class="tile-filters my-4">
