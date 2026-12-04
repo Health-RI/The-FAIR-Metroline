@@ -13,7 +13,7 @@ Become part of the FAIR Metroline team:
 
 Send an email to [Mijke Jetten](mailto:mijke.jetten@health-ri.nl) or [Sander de Ridder](mailto:sander.deridder@health-ri.nl) and we will contact you to discuss the possibilities.
 
-If you have a suggestion about one of the pages, but are not interested in joining one of the groups, please feel free to fill in our [feedback form]({{site.baseurl}}/contact). Your insights are valuable, and we welcome your contributions to improve the FAIR Metroline.
+If you have a suggestion about one of the pages, but are not interested in joining one of the groups, please feel free to fill in our [feedback form]({{site.baseurl}}/contact#quick-suggestion). Your insights are valuable, and we welcome your contributions to improve the FAIR Metroline.
 
 ## Contribute to the FAIR Metroline in various ways
 There are various ways you can contribute to the development of the FAIR Metroline pages:

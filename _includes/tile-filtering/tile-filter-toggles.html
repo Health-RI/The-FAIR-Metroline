@@ -1,0 +1,27 @@
+<!--
+FAIR principle toggle filter in the FAIR letter colours, rendered as "F A I R | FAIR" (FAIR steps) or
+"F A I R | ✓ Assessment & planning" (tool catalogue, with tools=true).
+Selected toggles combine (AND). An exclusive toggle (FAIR) switches the letters off and the other way round.
+Usage: {% raw %}{% include tile-filtering/tile-filter-toggles.html id="fair-input" label="Filter on FAIR" [tools=true] %}{% endraw %}
+Tiles need a data-fair attribute. FAIR steps hold "fair" or lowercase letters, e.g. "a r".
+Tools hold the slugified names from _data/fair_tags.yml, e.g. "findable fair-assessment-planning".
+-->
+<div class="tile-filter-toggle-row">
+        <span class="tile-filter-toggle-label" id="{{ include.id }}-label">{{ include.label | default: "FAIR principle" }}</span>
+        <div class="tile-filter-toggle-group" role="group" id="{{ include.id }}" aria-labelledby="{{ include.id }}-label" data-filter-key="fair" data-query-param="fair">
+            {%- for tag in site.data.fair_tags %}
+            {%- if tag.code == "planning" %}{% continue %}{% endif %}
+            <button type="button" class="tile-filter-toggle tile-filter-toggle--{{ tag.code }}" data-value="{% if include.tools %}{{ tag.name | slugify }}{% else %}{{ tag.code | downcase }}{% endif %}" aria-pressed="false" title="{{ tag.name }}">{{ tag.code }}</button>
+            {%- endfor %}
+            <span class="tile-filter-toggle-divider" aria-hidden="true"></span>
+            {%- if include.tools %}
+            {%- assign planning = site.data.fair_tags | where: "code", "planning" | first %}
+            <button type="button" class="tile-filter-toggle tile-filter-toggle--planning" data-value="{{ planning.name | slugify }}" aria-pressed="false" title="{{ planning.text }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>{{ planning.short | default: planning.name }}</button>
+            {%- else %}
+            <button type="button" class="tile-filter-toggle" data-value="fair" data-exclusive="true" aria-pressed="false" title="Covers all four FAIR principles">FAIR</button>
+            {%- endif %}
+            <button type="button" class="tile-filter-clear tile-filter-toggle-clear" title="Clear FAIR principle selection" data-target="{{ include.id }}">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+</div>

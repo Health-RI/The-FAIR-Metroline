@@ -223,3 +223,218 @@
     font-size: 1.1rem;
   }
 }
+
+// FAIR principle toggle filter (_includes/tile-filtering/tile-filter-toggles.html):
+// "F A I R | FAIR" on the FAIR steps, "F A I R | Assessment & planning" in the tool catalogue
+$fair-toggle-colors: map-merge($fair-colors, (planning: $fair-planning-color));
+
+.tile-filter-toggle-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  min-height: calc(1.5em + 0.75rem + 2px); // same height as the select filters
+}
+
+.tile-filter-toggle-label {
+  font-weight: 600;
+  color: $primary;
+}
+
+.tile-filter-toggle-group {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+
+  .tile-filter-toggle-clear {
+    border: 0;
+    background: none;
+    padding: 0 0.25rem;
+    margin-left: 0.15rem;
+    color: #6c757d;
+
+    &:hover {
+      color: $primary;
+    }
+  }
+
+  .tile-filter-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.9rem;
+    height: 1.9rem;
+    padding: 0 0.6rem;
+    border: 1.5px solid #c9d6ea;
+    border-radius: 999px;
+    background-color: #f5f8fd;
+    color: $primary;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease,
+      box-shadow 0.15s ease, transform 0.15s ease;
+
+    &:hover {
+      border-color: #328cc1;
+      background-color: #e8f1fb;
+      transform: translateY(-1px);
+    }
+
+    &:focus-visible {
+      outline: none;
+      box-shadow: 0 0 0 0.2rem rgba(50, 140, 193, 0.35);
+    }
+
+    &.active {
+      border-color: $primary;
+      background-color: $primary;
+      color: #fff;
+      box-shadow: 0 2px 6px rgba(20, 51, 104, 0.3);
+    }
+  }
+
+  // FAIR letters and planning in the homepage chip colours
+  @each $code, $color in $fair-toggle-colors {
+    .tile-filter-toggle--#{$code} {
+      border-color: rgba($color, 0.35);
+      background-color: rgba($color, 0.06);
+      color: $color;
+
+      &:hover {
+        border-color: $color;
+        background-color: rgba($color, 0.12);
+      }
+
+      &.active {
+        border-color: $color;
+        background-color: $color;
+        color: #fff;
+        box-shadow: 0 2px 6px rgba($color, 0.35);
+      }
+    }
+  }
+
+  .tile-filter-toggle--planning {
+    gap: 0.35rem;
+    letter-spacing: 0;
+
+    svg {
+      width: 0.85rem;
+      height: 0.85rem;
+    }
+  }
+
+  .tile-filter-toggle-divider {
+    align-self: stretch;
+    width: 1.5px;
+    margin: 0.15rem 0.3rem;
+    border-radius: 1px;
+    background-color: #c9d6ea;
+  }
+}
+
+// Filter header on the FAIR Metroline steps and tool catalogue overviews: a soft card in the theme colours
+.tile-filters {
+  padding: 1.25rem 1.5rem;
+  background: linear-gradient(135deg, rgba($primary, 0.06), rgba($link-color, 0.03));
+  border: 1px solid rgba($primary, 0.12);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba($primary, 0.06);
+
+  .form-control,
+  .form-select {
+    background-color: #fff;
+  }
+
+  #advanced-filters > .row {
+    margin-top: 0.75rem;
+    border-top: 1px dashed rgba($primary, 0.2);
+  }
+}
+
+@media (max-width: 576px) {
+  .tile-filters {
+    padding: 1rem;
+  }
+}
+
+.tile-filters-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1rem;
+
+  .tile-filters-more {
+    border-radius: 999px;
+    padding-inline: 0.9rem;
+
+    i {
+      margin-right: 0.3rem;
+    }
+
+    &[aria-expanded="true"] {
+      background-color: $primary;
+      color: #fff;
+
+      .badge {
+        background-color: #fff !important;
+        color: $primary;
+      }
+    }
+  }
+}
+
+// FAIR letters on navigation cards (_includes/tile-filtering/fair-tags.html), in the homepage chip colours
+.tool-tags.fair-tags {
+  gap: 0.3rem;
+}
+
+.fair-tag-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: $fair-planning-color;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: help;
+
+  svg {
+    width: 0.85rem;
+    height: 0.85rem;
+  }
+}
+
+.fair-tag-planning {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0 0.7rem 0 0;
+  border-radius: 999px;
+  background: rgba($fair-planning-color, 0.1);
+  color: $fair-planning-color;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: help;
+}
+
+.fair-tag-letter--all {
+  width: auto;
+  padding: 0 0.6rem;
+  border-radius: 999px;
+  background: $primary;
+  letter-spacing: 0.04em;
+}
+
+@each $letter, $color in $fair-colors {
+  .fair-tag-letter--#{$letter} {
+    background: $color;
+  }
+}

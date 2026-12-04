@@ -5,25 +5,27 @@
 {%- endfor %}
 {%- assign all_types = all_types | split: "," | uniq | sort %}
 
-<!-- Filter controls -->
-<div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-2 my-4">
-  <div class="col">
-    <div class="input-group">
-      <label class="input-group-text" for="type-filter">Filter by type</label>
-      <select class="form-select" id="type-filter" aria-label="Filter by type">
-        <option value="">All types</option>
-        {%- for type in all_types %}{%- if type != "" %}
-        <option value="{{ type | slugify }}">{{ type | capitalize }}</option>
-        {%- endif %}{%- endfor %}
-      </select>
-      <button class="btn btn-primary" title="Clear type filter" type="button" id="clear-type-filter"><i class="fa-solid fa-backspace"></i></button>
+<!-- Filter controls, in the same card as the FAIR steps and tool catalogue filters (.tile-filters) -->
+<div class="tile-filters my-4">
+  <div class="row g-3 row-cols-1 row-cols-lg-2">
+    <div class="col">
+      <div class="input-group">
+        <span class="input-group-text" id="search-label-use-cases"><i class="fa-solid fa-magnifying-glass"></i></span>
+        <input type="text" id="use-case-search" class="form-control" placeholder="Search use cases" aria-label="Search use cases" aria-describedby="search-label-use-cases">
+        <button class="btn btn-primary" title="Clear the search" type="button" id="clear-search"><i class="fa-solid fa-backspace"></i></button>
+      </div>
     </div>
-  </div>
-  <div class="col">
-    <div class="input-group">
-      <span class="input-group-text"><i class="fa-solid fa-magnifying-glass"></i></span>
-      <input type="text" id="use-case-search" class="form-control" placeholder="Search use cases...">
-      <button class="btn btn-primary" title="Clear search" type="button" id="clear-search"><i class="fa-solid fa-backspace"></i></button>
+    <div class="col">
+      <div class="input-group">
+        <label class="input-group-text" for="type-filter">Type</label>
+        <select class="form-select" id="type-filter">
+          <option value="">All types</option>
+          {%- for type in all_types %}{%- if type != "" %}
+          <option value="{{ type | slugify }}">{{ type | capitalize }}</option>
+          {%- endif %}{%- endfor %}
+        </select>
+        <button class="btn btn-primary" title="Clear type filter" type="button" id="clear-type-filter"><i class="fa-solid fa-backspace"></i></button>
+      </div>
     </div>
   </div>
 </div>
