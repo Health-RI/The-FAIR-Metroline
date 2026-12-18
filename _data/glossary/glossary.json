@@ -33,6 +33,20 @@
     "aliases": []
   },
   {
+    "term": "Application profile",
+    "definition": "An application profile is a metadata design specification that uses a selection of terms from multiple metadata vocabularies, with added constraints, to meet application-specific requirements.",
+    "sources": [
+      {
+        "label": "DublinCore",
+        "url": "https://www.dublincore.org/resources/glossary/application_profile/"
+      }
+    ],
+    "aliases": [
+      "Metadata application profile",
+      "Metadata profile"
+    ]
+  },
+  {
     "term": "Application Programming Interface",
     "definition": "An API (Application Programming Interface) is used by software components to exchange data in a formalized way.",
     "sources": [
@@ -1094,6 +1108,19 @@
     "aliases": []
   },
   {
+    "term": "Metadata schema",
+    "definition": "A metadata schema is a formalized collection of required and optional metadata elements that can help standardize how people and institutions describe information resources. Employing a metadata schema can help ease the process of searching for resources and sharing information about resources.",
+    "sources": [
+      {
+        "label": "NNLM",
+        "url": "https://www.nnlm.gov/resources/data/data-glossary/metadata"
+      }
+    ],
+    "aliases": [
+      "Metadata scheme"
+    ]
+  },
+  {
     "term": "Methontology",
     "definition": "A Methodology to Build Ontologies from Scratch.",
     "citation": "Fernández-López, Mariano & Gomez-Perez, Asuncion & Juristo, Natalia. (1997). METHONTOLOGY: from ontological art towards ontological engineering. Engineering Workshop on Ontological Engineering (AAAI97).",
@@ -1282,6 +1309,17 @@
     "term": "Project manager",
     "definition": "Coordinates planning, resources, stakeholders and delivery to ensure project objectives are met.",
     "sources": [],
+    "aliases": []
+  },
+  {
+    "term": "Provenance",
+    "definition": "Provenance is information about entities, activities, and people involved in producing a piece of data or thing, which can be used to form assessments about its quality, reliability or trustworthiness.",
+    "sources": [
+      {
+        "label": "W3C",
+        "url": "https://www.w3.org/TR/PROV-overview/"
+      }
+    ],
     "aliases": []
   },
   {
