@@ -26,7 +26,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          ref: dev
+          ref: main
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1.204.0
@@ -59,7 +59,7 @@ jobs:
       - name: Open or update the pull request
         uses: peter-evans/create-pull-request@v7
         with:
-          base: dev
+          base: main
           branch: bot/refresh-tool-data
           add-paths: _data/tools_fetched.json
           commit-message: Refresh tool registry data
