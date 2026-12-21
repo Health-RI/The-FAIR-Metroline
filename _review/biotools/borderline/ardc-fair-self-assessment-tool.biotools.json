@@ -1,0 +1,63 @@
+{
+  "name": "ARDC FAIR Data Self-Assessment Tool",
+  "biotoolsID": "ardc_fair_data_self-assessment_tool",
+  "description": "The ARDC FAIR Self Assessment Tool is a short online survey that provides a questionnaire-based self-assessment of FAIRness maturrity of research data and links to resources that can help improve the result.",
+  "homepage": "https://ardc.edu.au/resource/fair-data-self-assessment-tool/",
+  "toolType": [
+    "Web application"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3572",
+      "term": "Data quality management"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_2428",
+          "term": "Validation"
+        }
+      ]
+    }
+  ],
+  "license": "GPL-3.0",
+  "cost": "Free of charge",
+  "download": [
+    {
+      "url": "https://fairdata.ardc.edu.au/",
+      "type": "Downloads page"
+    },
+    {
+      "url": "https://github.com/au-research/FAIR-Data-Assessment-Tool/releases",
+      "type": "Downloads page"
+    }
+  ],
+  "link": [
+    {
+      "url": "https://github.com/au-research/FAIR-Data-Assessment-Tool",
+      "type": [
+        "Repository"
+      ]
+    },
+    {
+      "url": "https://github.com/au-research/FAIR-Data-Assessment-Tool/issues",
+      "type": [
+        "Issue tracker"
+      ]
+    }
+  ],
+  "credit": [
+    {
+      "name": "Australian Research Data Commons",
+      "typeEntity": "Institute",
+      "typeRole": [
+        "Developer"
+      ]
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}

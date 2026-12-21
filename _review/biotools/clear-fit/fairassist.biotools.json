@@ -1,0 +1,48 @@
+{
+  "name": "FAIRassist",
+  "biotoolsID": "fairassist",
+  "description": "FAIRassist helps users discover FAIR assessment tools and compare options before choosing an approach for assessing data or metadata FAIRness.",
+  "homepage": "https://fairassist.org/",
+  "toolType": [
+    "Database portal",
+    "Web application",
+    "Web API",
+    "Web service"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3572",
+      "term": "Data quality management"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_2421",
+          "term": "Database search"
+        }
+      ]
+    }
+  ],
+  "license": "AGPL-3.0",
+  "cost": "Free of charge",
+  "accessibility": "Open access",
+  "link": [
+    {
+      "url": "https://github.com/FAIRsharing/FAIRassist-App",
+      "type": [
+        "Repository"
+      ]
+    },
+    {
+      "url": "https://github.com/FAIRsharing/FAIRassist-App/issues",
+      "type": [
+        "Issue tracker"
+      ]
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}

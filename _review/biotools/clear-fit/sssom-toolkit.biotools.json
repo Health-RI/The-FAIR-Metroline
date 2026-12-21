@@ -1,0 +1,99 @@
+{
+  "name": "sssom-py",
+  "biotoolsID": "sssom-py",
+  "description": "sssom-py is the Python library and command-line tool for the Simple Standard for Sharing Ontological Mappings (SSSOM). It parses, validates, merges and compares mapping files and converts them between TSV, RDF, OWL and JSON, so that ontology mappings and their provenance stay reusable and maintainable.",
+  "homepage": "https://mapping-commons.github.io/sssom-py/",
+  "toolType": [
+    "Library",
+    "Command-line tool",
+    "Ontology",
+    "Workflow"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3391",
+      "term": "Omics"
+    },
+    {
+      "uri": "http://edamontology.org/topic_0089",
+      "term": "Ontology and terminology"
+    },
+    {
+      "uri": "http://edamontology.org/topic_3345",
+      "term": "Data identity and mapping"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_3282",
+          "term": "ID mapping"
+        },
+        {
+          "uri": "http://edamontology.org/operation_0336",
+          "term": "Format validation"
+        },
+        {
+          "uri": "http://edamontology.org/operation_3434",
+          "term": "Conversion"
+        },
+        {
+          "uri": "http://edamontology.org/operation_3436",
+          "term": "Aggregation"
+        }
+      ]
+    }
+  ],
+  "license": "BSD-3-Clause",
+  "cost": "Free of charge",
+  "documentation": [
+    {
+      "url": "https://github.com/mapping-commons/sssom-py",
+      "type": [
+        "General"
+      ]
+    },
+    {
+      "url": "https://mapping-commons.github.io/sssom/",
+      "type": [
+        "User manual"
+      ]
+    }
+  ],
+  "download": [
+    {
+      "url": "https://mapping-commons.github.io/sssom-py/installation/",
+      "type": "Downloads page"
+    },
+    {
+      "url": "https://github.com/mapping-commons/sssom-py/releases",
+      "type": "Downloads page"
+    }
+  ],
+  "link": [
+    {
+      "url": "https://github.com/mapping-commons/sssom-py/issues",
+      "type": [
+        "Issue tracker"
+      ]
+    }
+  ],
+  "publication": [
+    {
+      "doi": "10.1093/database/baac035",
+      "type": [
+        "Primary"
+      ]
+    }
+  ],
+  "otherID": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.6611513"
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}

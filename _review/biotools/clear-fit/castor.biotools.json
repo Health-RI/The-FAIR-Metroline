@@ -1,0 +1,87 @@
+{
+  "name": "Castor EDC",
+  "biotoolsID": "castor_edc",
+  "description": "Castor EDC is a cloud-based electronic data capture system designed to simplify clinical data collection and ensure interoperability. It integrates easily with broader clinical trial systems and is part of EDC tools for build speed, and studies.",
+  "homepage": "https://www.castoredc.com/",
+  "toolType": [
+    "Web application",
+    "Web API",
+    "Web service",
+    "Mobile application"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3379",
+      "term": "Preclinical and clinical studies"
+    },
+    {
+      "uri": "http://edamontology.org/topic_3063",
+      "term": "Medical informatics"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_2409",
+          "term": "Data handling"
+        }
+      ]
+    }
+  ],
+  "license": "Proprietary",
+  "cost": "Commercial",
+  "accessibility": "Restricted access",
+  "documentation": [
+    {
+      "url": "https://helpdesk.castoredc.com/hc/en-us",
+      "type": [
+        "General"
+      ]
+    },
+    {
+      "url": "https://helpdesk.castoredc.com/",
+      "type": [
+        "User manual"
+      ]
+    },
+    {
+      "url": "https://academy.castoredc.com/",
+      "type": [
+        "Training material"
+      ]
+    },
+    {
+      "url": "https://www.castoredc.com/resources/webinars/",
+      "type": [
+        "Training material"
+      ]
+    },
+    {
+      "url": "https://forms.castoredc.com/",
+      "type": [
+        "Other"
+      ]
+    }
+  ],
+  "link": [
+    {
+      "url": "https://github.com/castoredc",
+      "type": [
+        "Other"
+      ]
+    }
+  ],
+  "credit": [
+    {
+      "name": "Castor",
+      "typeEntity": "Institute",
+      "typeRole": [
+        "Provider"
+      ]
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}

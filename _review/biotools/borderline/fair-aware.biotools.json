@@ -1,0 +1,51 @@
+{
+  "name": "FAIR Aware",
+  "biotoolsID": "fair_aware",
+  "description": "FAIR Aware is an online tool from DANS for assessing and improving general awareness of the FAIR data principles.",
+  "homepage": "https://fairaware.dans.knaw.nl/",
+  "toolType": [
+    "Web application"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3572",
+      "term": "Data quality management"
+    }
+  ],
+  "cost": "Free of charge",
+  "accessibility": "Open access",
+  "documentation": [
+    {
+      "url": "https://www.fairsfair.eu/fair-aware",
+      "type": [
+        "General"
+      ]
+    }
+  ],
+  "download": [
+    {
+      "url": "https://github.com/FAIRsFAIR/fair-aware/releases",
+      "type": "Downloads page"
+    }
+  ],
+  "link": [
+    {
+      "url": "https://github.com/FAIRsFAIR/fair-aware",
+      "type": [
+        "Repository"
+      ]
+    }
+  ],
+  "credit": [
+    {
+      "name": "DANS",
+      "typeEntity": "Institute",
+      "typeRole": [
+        "Developer"
+      ]
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}
