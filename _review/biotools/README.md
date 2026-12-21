@@ -41,7 +41,7 @@ The files were validated against the official biotoolsSchema (`jsonschema/biotoo
    - `collectionID` is `Tools4FAIR` on every file. The first registration creates the collection.
    - You may also want to add the ELIXIR community "Research Data Management". It is left out of the files.
 3. Save. You become the owner of the entry.
-4. Put the new bio.tools URL in the "bio.tools id" column of the review workbook. Re-import with `_review/scripts/import_review.py`, which strips the URL prefix, then run `_scripts/fetch_tool_data.rb` so `_data/tools_fetched.json` picks up the entry.
+4. Put the new bio.tools URL in the "new bio.tools id" column of the excel.
 
 ## Mapping notes
 
