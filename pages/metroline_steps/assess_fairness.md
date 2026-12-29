@@ -54,7 +54,7 @@ You set out by defining [FAIRification objectives]({{site.baseurl}}/metroline_st
 %}
 
 After reflecting on your original objectives in step 1, it’s important to objectively assess your data’s FAIRness at this stage. You can do this by using FAIR assessment tools. 
-* If you performed a pre-FAIR assessment earlier in the process, consider repeating the same approach at this stage to evaluate progress over time. This may involve automated tools or checklist-based self-assessments. Information about different FAIR evaluation methods can be found in [Metroline step: Pre-FAIR assessment]({{site.baseurl}}/metroline_steps/pre_fair_assessment).
+* If you performed a pre-FAIR assessment earlier in the process, consider repeating the same approach at this stage to evaluate progress over time. This may involve automated tools or checklist-based self-assessments. Information about different FAIR evaluation methods can be found in [FAIR step: Pre-FAIR assessment]({{site.baseurl}}/metroline_steps/pre_fair_assessment).
 
 
 {% include how-to-summary-end.html %}
@@ -99,7 +99,7 @@ For external publication, it's good practice to also publish a summary of the FA
 
 Even if your FAIRification efforts are complete for now, evolving requirements, such as changes in metadata standards, may require future updates. It is therefore essential to continue monitoring your resource to ensure it remains FAIR over time. 
 
-To help keep an overview of the original FAIRification objectives, their status, and possible changes in the process, it might be useful to update this information in your datamanagement plan. Consider going back to [Metroline Step: Define FAIRification objectives]({{site.baseurl}}/metroline_steps/define_fairification_objectives) to redefine the original FAIR objectives.
+To help keep an overview of the original FAIRification objectives, their status, and possible changes in the process, it might be useful to update this information in your datamanagement plan. Consider going back to [FAIR step: Define FAIRification objectives]({{site.baseurl}}/metroline_steps/define_fairification_objectives) to redefine the original FAIR objectives.
 
 
 {% include how-to-summary-end.html %}

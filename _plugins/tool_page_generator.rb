@@ -297,7 +297,7 @@ module Jekyll
       url.to_s.sub(%r{\Ahttps?://(www\.)?}, '').chomp('/')
     end
 
-    # Which Metroline step pages mention each tool through show-badges / show-tiles.
+    # Which FAIR step pages mention each tool through show-badges / show-tiles.
     def metroline_steps_by_tool(site)
       index = Hash.new { |h, k| h[k] = [] }
       steps_meta = (site.data['metroline_steps'] || []).to_h { |st| ["/#{st['url']}", st] }
@@ -314,7 +314,7 @@ module Jekyll
     end
 
     # Use cases per tool (_data/use-cases, listed in _data/use_cases_list.yml): a use case relates to a
-    # tool when one of its journey stops lists the tool (tool_ids) or a Metroline step that mentions it
+    # tool when one of its journey stops lists the tool (tool_ids) or a FAIR step that mentions it
     # (step_ids). Prerequisite stops are steps taken before the use case starts, so they do not count.
     def use_cases_by_tool(site, steps_by_tool)
       data = site.data['use-cases'] || {}

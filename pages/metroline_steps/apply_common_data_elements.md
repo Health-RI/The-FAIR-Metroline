@@ -141,7 +141,7 @@ To illustrate how CDEs can be used, consider the example for the [CMS Discharge 
 </div>
 
 
-On this page we provide you with resources to help you find CDEs and provide guidance on how to proceed if no CDEs are available. Once you have identified the relevant CDEs for your research you can use them as a starting point to build, for example, your electronic Case Reports Forms (see [Metroline step: Design eCRF]({{site.baseurl}}/metroline_steps/design_ecrf)).
+On this page we provide you with resources to help you find CDEs and provide guidance on how to proceed if no CDEs are available. Once you have identified the relevant CDEs for your research you can use them as a starting point to build, for example, your electronic Case Reports Forms (see [FAIR step: Design eCRF]({{site.baseurl}}/metroline_steps/design_ecrf)).
 
 
 ## Why is this step important
@@ -154,7 +154,7 @@ Benefits of using Common Data Elements are highlighted below.
 * **Leverages community expertise.** Many CDEs are developed by domain experts, reviewed by peers and tested in real-world settings, offering reliable, consensus-based definitions.
 
 ## How to
-To promote standardisation, data sharing and interoperability, researchers should start with reusing existing Common Data Elements (CDEs) whenever possible. CDEs define individual variables, while relationships between these elements within or across datasets are typically described in semantic data models (see [Metroline step: Create or reuse a semantic model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model)). Follow the steps below to identify and apply suitable CDEs for your study or data collection effort.
+To promote standardisation, data sharing and interoperability, researchers should start with reusing existing Common Data Elements (CDEs) whenever possible. CDEs define individual variables, while relationships between these elements within or across datasets are typically described in semantic data models (see [FAIR step: Create or reuse a semantic model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model)). Follow the steps below to identify and apply suitable CDEs for your study or data collection effort.
 
 {% include how-to-summary-start.html
    number="1"
@@ -212,12 +212,12 @@ Once you've identified relevant Common Data Elements (CDEs), you can:
 Your dataset will likely include CDEs alongside context-specific variables. Augment the CDEs with variables you are missing. Ensure your codebook distinguishes between reused, adapted and new elements.
 
 {% capture important_reuse %}
-Whenever possible, reuse or preserve the ontology codes that come with a CDE (e.g. SNOMED CT, LOINC, HPO). These codes support semantic interoperability and machine-readable integration across systems and datasets. To learn more, see [Metroline step: Create or reuse a semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model).
+Whenever possible, reuse or preserve the ontology codes that come with a CDE (e.g. SNOMED CT, LOINC, HPO). These codes support semantic interoperability and machine-readable integration across systems and datasets. To learn more, see [FAIR step: Create or reuse a semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model).
 {% endcapture %}
 
 {% include info-box.html type="warning" title="Important" text=important_reuse%}
 
-If a CDE does not yet include annotations, such as the concept identifiers in the yellow box in the [Table in the Short description](#cde_table), aim to add these annotations yourself. Ensure you document your annotations and adaptations explicitly, for example in a codebook or data dictionary that is shared alongside your dataset. If the original CDE repository or provider supports community feedback or contributions, consider sharing your modifications to support future updates and harmonisation efforts. Poorly documented adaptations can reduce interoperability and lead to semantic inconsistencies between datasets, even when elements appear similar. To learn more about codebooks, see [Metroline step: Analyse data semantics]({{site.baseurl}}/metroline_steps/analyse_data_semantics).
+If a CDE does not yet include annotations, such as the concept identifiers in the yellow box in the [Table in the Short description](#cde_table), aim to add these annotations yourself. Ensure you document your annotations and adaptations explicitly, for example in a codebook or data dictionary that is shared alongside your dataset. If the original CDE repository or provider supports community feedback or contributions, consider sharing your modifications to support future updates and harmonisation efforts. Poorly documented adaptations can reduce interoperability and lead to semantic inconsistencies between datasets, even when elements appear similar. To learn more about codebooks, see [FAIR step: Analyse data semantics]({{site.baseurl}}/metroline_steps/analyse_data_semantics).
 
 {% capture infobox_text1 %}
 In addition to the set of common data elements for rare diseases registration, study and disease specific data elements were [identified and agreed upon](https://pmc.ncbi.nlm.nih.gov/articles/PMC9166638/) through collaboration among various European Reference Networks (ERNs). These additional elements were determined on a study-to-study basis and included patient-reported outcomes, such as those captured by the [OVAMA Questionnaire](https://ovama.org/ovama-questionnaire/).

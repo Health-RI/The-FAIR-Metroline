@@ -3,7 +3,7 @@ title: Register resource level metadata
 permalink: /metroline_steps/register_resource_level_metadata
 ---
 
-***Disclaimer:** This FAIR Metroline Step focuses solely on the registration of metadata. It does not cover the technical details of metadata schemas or {% include toolassemblies/show-badges.html ids="fair-data-point" %}, both of which will be detailed in subsequent FAIR Metroline Steps.*
+***Disclaimer:** This FAIR step focuses solely on the registration of metadata. It does not cover the technical details of metadata schemas or {% include toolassemblies/show-badges.html ids="fair-data-point" %}, both of which will be detailed in subsequent FAIR steps.*
 
 {% include glossary_tooltips.html %}
 {% include assign_current_step.html %}
@@ -89,7 +89,7 @@ In this step, you need to define the conceptual units of information, known as m
 Questions to consider:
 * What metadata can be utilised to make resources more Findable?
 * What metadata are already in use by others in the same field and can be reused?
-For guidance on this process, read [Metroline Step: Assess availability of your metadata.](assess_availability_of_your_metadata)
+For guidance on this process, read [FAIR step: Assess availability of your metadata.](assess_availability_of_your_metadata)
 
 **Outcome:** a list of metadata elements tailored for each resource type.
 

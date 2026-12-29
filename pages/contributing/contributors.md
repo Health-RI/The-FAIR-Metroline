@@ -3,7 +3,7 @@ title: Contributors
 permalink: contributing/contributors
 ---
 
-The FAIR Metroline is a collaborative effort involving an ever growing community. Join us today! 
+The FAIR Metroline is created by [Health-RI](https://www.health-ri.nl/) and [TDCC-LSH](https://tdcc.nl/about-tddc/lsh/). It is a collaborative effort involving an ever growing community, with writers, reviewers and editors from Health-RI and Dutch institutes, including Amsterdam UMC, Erasmus MC, Leiden University Libraries, LUMC, Maastricht University, NKI, Radboudumc and UMCG. Join us today!
 
 ## Current members
 ### Writing group {#cur-writers}

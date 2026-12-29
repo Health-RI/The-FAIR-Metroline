@@ -335,7 +335,7 @@ $fair-toggle-colors: map-merge($fair-colors, (planning: $fair-planning-color));
   }
 }
 
-// Filter header on the FAIR Metroline steps and tool catalogue overviews: a soft card in the theme colours
+// Filter header on the FAIR steps and tool catalogue overviews: a soft card in the theme colours
 .tile-filters {
   padding: 1.25rem 1.5rem;
   background: linear-gradient(135deg, rgba($primary, 0.06), rgba($link-color, 0.03));

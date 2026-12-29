@@ -23,7 +23,7 @@ Every value in an entry of `_data/tools_v2.yml` is either verified or pending:
 |---|---|---|
 | **Written by editors** | `tools_v2.yml` | name, short description, About text, tool types, FAIR tags, life cycle, domains, licence(s), cost, code availability, homepage (and whether it opens the tool), documentation, download, other links, logo, registry ids, keywords, institutes, related tools |
 | **Fetched** at build time | bio.tools, GitHub | activity, metrics, citations, source code and issue tracker links; only once the registry ids are verified |
-| **Derived** | the site | Metroline steps (from `show-badges` / `show-tiles` in step pages) and use cases (through those steps) |
+| **Derived** | the site | FAIR steps (from `show-badges` / `show-tiles` in step pages) and use cases (through those steps) |
 
 When a field has more than one source, the page takes, in order: the verified value, the value fetched with
 verified ids, the pending value, the value fetched with pending ids. Ids can be verified one at a time (for

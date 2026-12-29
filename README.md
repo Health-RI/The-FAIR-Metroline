@@ -6,7 +6,7 @@
   <img src="assets/img/main_logo.png" alt="Logo" style="float: left; margin-right: 15px; width: 50px;">
 </p>
 
- The FAIR Metroline provides practical guidance to help you reach your FAIR goals and make your data more FAIR. Each Metroline step includes a short description, aimed at a general audience, as well as a section describing the expertise that may be necessary for the how-to section. This expertise can vary greatly per step and may include, for example, domain experts, software engineers or legal professionals. Given the time commitment and specialised knowledge needed, most steps will require the expertise of at least a data steward.
+ The FAIR Metroline provides practical guidance to help you reach your FAIR goals and make your data more FAIR. Each FAIR step includes a short description, aimed at a general audience, as well as a section describing the expertise that may be necessary for the how-to section. This expertise can vary greatly per step and may include, for example, domain experts, software engineers or legal professionals. Given the time commitment and specialised knowledge needed, most steps will require the expertise of at least a data steward.
 
 The development of the FAIR Metroline is currently ongoing in Confluence. To enhance flexibility and improve findability, we are transferring both published pages and those available for external review to this web-based version.
 
@@ -38,5 +38,7 @@ To stop: Press `Ctrl+C`
 This project is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See the [LICENSE.txt](./LICENSE.txt) file for the full legal text.
 
 ## Credits
+
+The FAIR Metroline is created by [Health-RI](https://www.health-ri.nl/) and [TDCC-LSH](https://tdcc.nl/about-tddc/lsh/), with writers and reviewers from Dutch institutes. See the [contributors](https://fairmetroline.org/contributing/contributors).
 
 This project was originally based on [elixir-toolkit-theme-example](https://github.com/ELIXIR-Belgium/elixir-toolkit-theme-example).

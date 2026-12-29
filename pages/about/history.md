@@ -49,7 +49,7 @@ In response to stakeholder requests to make FAIR accessible to a broad audience,
   <span class="position-absolute top-0 start-0 translate-middle p-2 bg-primary border border-3 border-white rounded-circle"></span>
   <div class="fw-bold text-primary mb-2">2024</div>
 
-Development of the [FAIR Metroline guidance pages]({{site.baseurl}}/fair_metroline_steps) begins. Experts from the [Health-RI hub and nodes](https://www.health-ri.nl/en/about-health-ri/our-experts/regional-nodes) co-develop content. Initial development takes place in the Health-RI co-working Confluence environment.
+Development of the [FAIR steps]({{site.baseurl}}/fair_metroline_steps) begins. Experts from the [Health-RI hub and nodes](https://www.health-ri.nl/en/about-health-ri/our-experts/regional-nodes) co-develop content. Initial development takes place in the Health-RI co-working Confluence environment.
 
 </div>
 
@@ -65,7 +65,7 @@ Following stakeholder requests for improved accessibility and usability, [FAIR M
   <span class="position-absolute top-0 start-0 translate-middle p-2 bg-primary border border-3 border-white rounded-circle"></span>
   <div class="fw-bold text-primary mb-2">End 2025</div>
 
-Initial versions of most FAIR Metroline guidance pages are completed. The Tool Assemblies project is integrated with FAIR Metroline, enabling direct references to relevant [tools]({{site.baseurl}}/toolassemblies/tool_selection) and creating a more cohesive and practical user experience.
+Initial versions of most FAIR steps are completed. The Tool Assemblies project is integrated with FAIR Metroline, enabling direct references to relevant [tools]({{site.baseurl}}/toolassemblies/tool_selection) and creating a more cohesive and practical user experience.
 
 </div>
 

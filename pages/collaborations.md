@@ -5,7 +5,7 @@ toc: false
 
 ## About FAIR Metroline
 
-The FAIR Metroline is a cooperative effort between the Health-RI Hub and Nodes, involving the many public and private organisations and initiatives that address the reuse of health and life sciences (research) data.
+The FAIR Metroline is created by [Health-RI](https://www.health-ri.nl/) and [TDCC-LSH](https://tdcc.nl/about-tddc/lsh/). It is a cooperative effort with the Health-RI Hub and Nodes, involving the many public and private organisations and initiatives that address the reuse of health and life sciences (research) data.
 
 {% assign sections = site.data.collaboration_sections %}
 {% include collaborations/collaboration-section-cards.html sections=sections %}
@@ -34,7 +34,7 @@ The tools we plan to integrate in our resource based on our collaboration with t
 
 {% include collaborations/future-tools-cards.html %}
 
-We invite you to collaborate with us as we continue to enhance and refine the various FAIR Metroline phases.
+We invite you to collaborate with us as we continue to enhance and refine the various FAIR steps.
 Read more about the FAIR Metroline development process and see the section below on the many ways you can
 contribute to this initiative.
 

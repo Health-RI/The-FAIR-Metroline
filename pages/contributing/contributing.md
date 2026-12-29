@@ -4,7 +4,7 @@ permalink: contributing/contributing
 sidebar: contributing
 ---
 
-The FAIR Metroline will be richer and more feasible to execute if we better consider the organisational context and existing best practices. As a result, the FAIR Metroline is a cooperative effort between the Health-RI Hub and Nodes, involving the many public and private organisations and initiatives that address the reuse of care and research data. We invite you to collaborate with us as we continue to enhance and refine the various FAIR Metroline phases. Read more about the [FAIR Metroline development process]() and see the section below on the many ways you can contribute to this initiative. 
+The FAIR Metroline will be richer and more feasible to execute if we better consider the organisational context and existing best practices. As a result, the FAIR Metroline is a cooperative effort between the Health-RI Hub and Nodes, involving the many public and private organisations and initiatives that address the reuse of care and research data. We invite you to collaborate with us as we continue to enhance and refine the various FAIR steps. Read more about the [FAIR Metroline development process]() and see the section below on the many ways you can contribute to this initiative. 
 
 Become part of the FAIR Metroline team:
 * Join the [Writing group]({{site.baseurl}}/contributing/development_process#writing-group) and collaborate with us to co-create pages. As a member of the Writing group, you'll have the opportunity to draft new content, improve existing pages, and ensure that the information is clear, accurate, and actionable. 

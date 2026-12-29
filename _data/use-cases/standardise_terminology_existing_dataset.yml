@@ -44,7 +44,7 @@
          <li>Confirm the mappings with the original research team or others who know the data.</li>
       </ol>
 
-      <b>Tip.</b> The sections on selecting ontologies and binding terms in  <a href='../../metroline_steps/use_ontologies_in_the_model/'>Use ontologies in the model</a> also apply here. For this scenario, you do not need to build a semantic model or convert your mappings to RDF or OWL. A well-documented mapping table is sufficient. 
+      <b>Tip.</b> The sections on selecting ontologies and binding terms in the FAIR step <a href='../../metroline_steps/use_ontologies_in_the_model/'>Use ontologies in the model</a> also apply here. For this scenario, you do not need to build a semantic model or convert your mappings to RDF or OWL. A well-documented mapping table is sufficient. 
   "
   step_ids:
     - 16

@@ -3,7 +3,7 @@
 #
 # Top-level values are verified by a reviewer. `pending` holds the same kinds of values that have not
 # been checked yet (or need a decision); the live site hides them, ?unverified=1 on a tool page shows them.
-# Values a page needs but nobody writes by hand are derived: Metroline steps and use cases (from the
+# Values a page needs but nobody writes by hand are derived: FAIR steps and use cases (from the
 # guidance pages) and, once registry ids are verified, data fetched from bio.tools / GitHub.
 
 $schema: https://json-schema.org/draft/2020-12/schema

@@ -13,7 +13,7 @@ permalink: /metroline_steps/query_over_resources
 > {{ current_step.summary }}
 
 ## Short description 
-When machine-readable (meta)data is exposed (see [Metroline step: Transform and Expose FAIR metadata]({{site.baseurl}}/metroline_steps/transform_and_expose_fair_metadata)), it becomes an accessible FAIR resource. In other words, a dataset or metadata collection which can be found, queried, and reused. Such resources are often hosted or described in catalogues and/or via [FAIR Data Points](https://www.fairdatapoint.org/), which expose (meta)data in a standardised way. This ability to discover and reuse data using the metadata resources is what makes FAIR so powerful: it turns isolated data into actionable knowledge for science.
+When machine-readable (meta)data is exposed (see [FAIR step: Transform and Expose FAIR metadata]({{site.baseurl}}/metroline_steps/transform_and_expose_fair_metadata)), it becomes an accessible FAIR resource. In other words, a dataset or metadata collection which can be found, queried, and reused. Such resources are often hosted or described in catalogues and/or via [FAIR Data Points](https://www.fairdatapoint.org/), which expose (meta)data in a standardised way. This ability to discover and reuse data using the metadata resources is what makes FAIR so powerful: it turns isolated data into actionable knowledge for science.
 
 These catalogues offer different levels of interaction:
 * **Browsing.** You can navigate through a {% include toolassemblies/show-badges.html ids="fair-data-point" %} (FDP) or catalogue to discover available datasets, for example in the [The National Health Data Catalogue](https://catalogus.healthdata.nl/en) or [EBI BioStudies](https://www.ebi.ac.uk/biostudies/studies/).
@@ -24,7 +24,7 @@ These catalogues offer different levels of interaction:
 
 Query results can be displayed in formats like **HTML**, **JSON**, **XML** or **CSV**, depending on the tool or user preference.
 
-This Metroline page focuses on **SPARQL** as it is the standard query language for [RDF-based resources](https://en.wikipedia.org/wiki/Resource_Description_Framework), which are the foundation of the [semantic web](https://en.wikipedia.org/wiki/Semantic_Web) and [linked data](https://en.wikipedia.org/wiki/Linked_data). These concepts aim to make data interoperable and machine-readable across domains, enabling powerful integration and reuse. SPARQL’s standardised syntax and ability to retrieve both metadata and data from diverse sources make it uniquely suited for querying structured web resources. While SPARQL is prominent in the semantic web domain, there are many other query languages tailored to different data models, research fields, and application needs (see table below).
+This FAIR step focuses on **SPARQL** as it is the standard query language for [RDF-based resources](https://en.wikipedia.org/wiki/Resource_Description_Framework), which are the foundation of the [semantic web](https://en.wikipedia.org/wiki/Semantic_Web) and [linked data](https://en.wikipedia.org/wiki/Linked_data). These concepts aim to make data interoperable and machine-readable across domains, enabling powerful integration and reuse. SPARQL’s standardised syntax and ability to retrieve both metadata and data from diverse sources make it uniquely suited for querying structured web resources. While SPARQL is prominent in the semantic web domain, there are many other query languages tailored to different data models, research fields, and application needs (see table below).
 
 | Query Language | Purpose | Used In | Example Repositories                                                                                                                                                                       |
 | --- | --- |---|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------| 
@@ -52,7 +52,7 @@ This how-to gives information about querying FAIR resources, starting with simpl
 %}
 
 The easiest way to explore FAIR data is through a catalogue or FAIR Data Point interface, such as the 
-[National Health Data Portal](https://www.healthdata.nl/), [FAIRsharing.org](http://fairsharing.org/) or Local FAIR Data Points (see [Metroline Step: Transform and expose FAIR (meta)data]({{site.baseurl}}/metroline_steps/transform_and_expose_fair_metadata) to learn more about FAIR Data Points). 
+[National Health Data Portal](https://www.healthdata.nl/), [FAIRsharing.org](http://fairsharing.org/) or Local FAIR Data Points (see [FAIR step: Transform and expose FAIR (meta)data]({{site.baseurl}}/metroline_steps/transform_and_expose_fair_metadata) to learn more about FAIR Data Points). 
 
 Here you can:
 * **Browse datasets** and read metadata (description, owner, access conditions).

@@ -83,7 +83,7 @@ Start by clarifying your goals for the data:
 * If your goal is data sharing, integration, or reuse, you'll need to design your codebook with more structure and metadata from the outset. This can include mapping the data elements to ontologies, but also: will I follow a data model or reuse common data elements.  
 * If your aim is internal analysis only, a lightweight and pragmatic codebook may suffice. 
 
-Also see [Metroline step: Apply common data elements]({{site.baseurl}}/metroline_steps/apply_common_data_elements) for more information.  
+Also see [FAIR step: Apply common data elements]({{site.baseurl}}/metroline_steps/apply_common_data_elements) for more information.  
 
 #### 3.1 - Reuse data elements where possible
 Before defining anything from scratch, check if suitable definitions already exist. 

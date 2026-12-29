@@ -689,7 +689,7 @@
   short_description: "Web platform for building and publishing health-data codebooks (data elements, value sets, terminology bindings); Nictiz hosts a Dutch instance."
   description: >-
     ART-DECOR can be used to publish structured metadata about datasets, including data elements and
-    codebooks. In FAIR Metroline guidance it is used as an example source for reusable codebooks and
+    codebooks. In the FAIR steps it is used as an example source for reusable codebooks and
     structured metadata for clinical studies and patient registries.
   tool_type: [Web application, Standard / specification, Registry / catalogue, Suite, Workbench]
   fair: [I, R]
@@ -807,7 +807,7 @@
   short_description: "Web-based electronic data capture for eCRFs, surveys and study databases; non-profit institutions run their own instance at no licence cost."
   description: >-
     REDCap is an electronic data capture platform used to build and manage online surveys and research
-    databases. In FAIR Metroline guidance it is discussed as a commonly used EDC system for eCRF design,
+    databases. In the FAIR steps it is discussed as a commonly used EDC system for eCRF design,
     including support for structured data capture and ontology search features.
   tool_type: [Web application, Workbench, Mobile application, Plug-in, Web API, Web service]
   fair: [A, I, R]
