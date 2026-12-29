@@ -4,7 +4,10 @@ sidebar: about
 ---
 
 ## About the FAIR Metroline
-The FAIR Metroline is collaborative initiative between Health-RI and the international FAIR community to provide readable and applicable guidance on how to make data FAIR.
+The FAIR Metroline is created by [Health-RI](https://www.health-ri.nl/) and [TDCC-LSH](https://tdcc.nl/about-tddc/lsh/), the Thematic Digital Competence Centre for Life Sciences & Health. Together with the international FAIR community, they provide readable and applicable guidance on how to make data FAIR.
+
+The guidance is written and reviewed by experts from Health-RI and Dutch institutes, including Amsterdam UMC, Erasmus MC, Leiden University Libraries, LUMC, Maastricht University, NKI, Radboudumc and UMCG. See the [Contributors page]({{site.baseurl}}/contributing/contributors) for everyone involved.
+
 It is based on the [Critical steps towards large-scale implementation of the FAIR data principles](https://doi.org/10.5281/zenodo.7867293) work by Bruna dos Santos Vieira, César Henrique Bernabé, Ines Henriques, Shuxin Zhang, Alberto Ballasteros Camara, Jose Antonio Ramírez García, et al.
 
 ## AI statement

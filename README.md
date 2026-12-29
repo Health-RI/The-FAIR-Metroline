@@ -39,4 +39,6 @@ This project is licensed under the [Creative Commons Attribution 4.0 Internation
 
 ## Credits
 
+The FAIR Metroline is created by [Health-RI](https://www.health-ri.nl/) and [TDCC-LSH](https://tdcc.nl/about-tddc/lsh/), with writers and reviewers from Dutch institutes. See the [contributors](https://fairmetroline.org/contributing/contributors).
+
 This project was originally based on [elixir-toolkit-theme-example](https://github.com/ELIXIR-Belgium/elixir-toolkit-theme-example).
