@@ -52,7 +52,7 @@ For each prioritised issue, define SMART objectives, goals that are
 * **Relevant.** Make sure it aligns with your overall FAIRification goals.
 * **Time-bound.** Set a clear deadline or timeframe for achieving the objective.
 
-These SMART objectives will guide the implementation of your solution plan and provide a way to measure progress. Make sure they align with your FAIRification objectives defined in [Metroline Step: Define FAIRification objectives]({{site.baseurl}}/metroline_steps/define_fairification_objectives). 
+These SMART objectives will guide the implementation of your solution plan and provide a way to measure progress. Make sure they align with your FAIRification objectives defined in [FAIR step: Define FAIRification objectives]({{site.baseurl}}/metroline_steps/define_fairification_objectives). 
 
 **Tip:** [The FAIRification Process framework](https://faircookbook.elixir-europe.org/content/recipes/introduction/fairification-process.html) emphasises defining clear goals before implementation. Taking the time to explicitly refine FAIRification goals at this stage helps ensure a structured and effective solution plan.
 
@@ -124,8 +124,8 @@ For example, when making data FAIR, datasets can be split into smaller sets, imp
 
 | Objective        | Action                               | Responsible                                      | Timeline | Resources                                                                                                                     | Status      |
 |------------------|--------------------------------------|--------------------------------------------------|----------|-------------------------------------------------------------------------------------------------------------------------------|-------------|
-| Improve metadata | Assess availability of your metadata | Data steward                                     | Week 1   | [Metroline Step: Assess availability of your metadata]({{site.baseurl}}/metroline_steps/assess_availability_of_your_metadata) | In Progress |
-| Improve metadata | Analyse metadata semantics           | Semantic specialist, domain expert, data Steward | Week 2   | [Metroline Step: Analyse data semantics]({{site.baseurl}}/metroline_steps/analyse_data_semantics)                             | To do       |
+| Improve metadata | Assess availability of your metadata | Data steward                                     | Week 1   | [FAIR step: Assess availability of your metadata]({{site.baseurl}}/metroline_steps/assess_availability_of_your_metadata) | In Progress |
+| Improve metadata | Analyse metadata semantics           | Semantic specialist, domain expert, data Steward | Week 2   | [FAIR step: Analyse data semantics]({{site.baseurl}}/metroline_steps/analyse_data_semantics)                             | To do       |
 
 **Example:** For GO-Plan, a template was developed to facilitate the identification of FAIRification objectives. This template has been successfully applied in two tutorials, with participants reporting that it effectively guided them through the process.
 

@@ -51,7 +51,7 @@
   status: "upcoming"
   description: |
     <ol>
-      <li>Search existing semantic models, standards and ontologies for concepts and relationships that represent the information identified in Step 1. See <a href='../../metroline_steps/create_or_reuse_a_semantic_model/'>Create or reuse a semantic (meta)data model</a> for suggestions on where to search.</li>
+      <li>Search existing semantic models, standards and ontologies for concepts and relationships that represent the information identified in Step 1. See the FAIR step <a href='../../metroline_steps/create_or_reuse_a_semantic_model/'>Create or reuse a semantic (meta)data model</a> for suggestions on where to search.</li>
       <li>Assess whether the available concepts accurately reflect the intended meaning of your data. Avoid reusing concepts solely because they have similar names.</li>
       <li>Select suitable concepts and relationships, record their identifiers (IRIs) so that they can be referenced unambiguously when defining the RDF pattern in Step 3, and determine whether any additional concepts need to be defined.</li>
     </ol>
@@ -127,7 +127,7 @@
   examples:
     - role: "Researcher"
       description: |
-        For this example, I use Ontotext Refine to map my operational data to the RDF pattern defined in Step 3. Other tools, such as OpenRefine with the RDF Transform extension, can also be used. See <a href='../../metroline_steps/apply_metadata_model/'>Apply (meta)data model</a> and <a href='../../metroline_steps/transform_and_expose_fair_metadata/'>Transform and expose FAIR (meta)data</a> for further guidance on selecting suitable tools.<br><br>
+        For this example, I use Ontotext Refine to map my operational data to the RDF pattern defined in Step 3. Other tools, such as OpenRefine with the RDF Transform extension, can also be used. See the FAIR steps <a href='../../metroline_steps/apply_metadata_model/'>Apply (meta)data model</a> and <a href='../../metroline_steps/transform_and_expose_fair_metadata/'>Transform and expose FAIR (meta)data</a> for further guidance on selecting suitable tools.<br><br>
         However, the software does not yet know which fields in my EDC system correspond to which elements in the RDF pattern.<br><br>
         To establish these connections, I create the following mappings:
         <table>
@@ -185,9 +185,9 @@
         </pre>
         This represents Patient 123 as an instance of the Schema.org Patient class and connects that patient to the PATO term for female phenotypic sex using the has phenotype relationship.<br><br>
         If the original value were PATO:0000384, the generated RDF would instead refer to the PATO term for male phenotypic sex.<br><br>
-        I manually check that the generated RDF correctly represents the information in the original patient record. For larger datasets or more complex models, automated checks can be used to compare the generated RDF with the source data. SHACL can also be used to validate the generated RDF against predefined constraints. See <a href='../../metroline_steps/use_ontologies_in_the_model/'>Use ontologies in the model</a> for guidance on automated constraint validation.<br><br>
+        I manually check that the generated RDF correctly represents the information in the original patient record. For larger datasets or more complex models, automated checks can be used to compare the generated RDF with the source data. SHACL can also be used to validate the generated RDF against predefined constraints. See the FAIR step <a href='../../metroline_steps/use_ontologies_in_the_model/'>Use ontologies in the model</a> for guidance on automated constraint validation.<br><br>
         The resulting RDF can be stored in a triplestore and queried using SPARQL, subject to the relevant access conditions. To make the dataset discoverable, I can also publish descriptive metadata through a FAIR Data Point (FDP), linking to the system where the RDF data are stored.<br><br>
-        For demonstration purposes, RDF generated from synthetic patient data following this example can be published through a hosted service such as TriplyDB, allowing readers to explore and query the example data directly. See <a href='../../metroline_steps/transform_and_expose_fair_metadata/'>Transform and expose FAIR (meta)data</a> for further guidance on storing and exposing RDF data.
+        For demonstration purposes, RDF generated from synthetic patient data following this example can be published through a hosted service such as TriplyDB, allowing readers to explore and query the example data directly. See the FAIR step <a href='../../metroline_steps/transform_and_expose_fair_metadata/'>Transform and expose FAIR (meta)data</a> for further guidance on storing and exposing RDF data.
 
 - title: "Done. You have generated and verified machine-readable RDF"
   status: "destination"

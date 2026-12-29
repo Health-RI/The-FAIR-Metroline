@@ -19,16 +19,16 @@ Understanding and clearly defining the meaning (semantics) of (meta)data is an i
 To illustrate the issue, consider the example where you receive a dataset with a variable called “date”. Without clearly defined semantics, it is unclear whether this means “date of data collection”, “admission date”, “date of birth”, or something else. This must be resolved before you can start analyzing the data or move forward with your FAIR goals, such as applying a semantic (meta)data model. In the How to section of this page we provide instructions to achieve this, along with an example following the different steps.
 
 The outcome of this step is a set of data elements (variables) with clear and unambiguous semantics, known as a codebook. For metadata, the outcome is a set of clearly defined metadata elements. This codebook provides information about the structural content of the data and can be made available following the approach described in 
-[Metroline Step: Register structural metadata]({{site.baseurl}}/metroline_steps/register_structural_metadata). Note that finding machine-actionable items from ontologies for the data elements is not yet part of this step, but is described in [Metroline Step: Create or reuse a semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model). 
+[FAIR step: Register structural metadata]({{site.baseurl}}/metroline_steps/register_structural_metadata). Note that finding machine-actionable items from ontologies for the data elements is not yet part of this step, but is described in [FAIR step: Create or reuse a semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model). 
 
 ## Why is this step important
-Several of the Metroline steps that follow rely on being familiar with your data. For example, in order to [create or reuse your semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model), it is crucial to understand the meaning and relationships of variables.
+Several of the FAIR steps that follow rely on being familiar with your data. For example, in order to [create or reuse your semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model), it is crucial to understand the meaning and relationships of variables.
 
 While performing this step, keep your FAIRification goals in mind. If you have a clear idea of your [FAIRification goals]({{site.baseurl}}/metroline_steps/define_fairification_objectives), it might be easier to define what elements should be present in your (meta)data and how these elements should be represented.
 
 For example, in a dataset a variable to collect sex-related data might be called ‘sex’. If the semantics of such variable are not provided or not analysed, it would be unclear if it means ‘biological sex at birth', ‘phenotypic sex’, or ‘gender’. These issues have to be solved before you start with 
-[Metroline Step: Create or reuse a semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model) or 
-[Metroline Step: Apply (meta)data model]({{site.baseurl}}/metroline_steps/apply_metadata_model).
+[FAIR step: Create or reuse a semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model) or 
+[FAIR step: Apply (meta)data model]({{site.baseurl}}/metroline_steps/apply_metadata_model).
 
 ## How to
 This How to-section describes three steps to take in order to make your (meta)data elements clear and unambiguous. It is applicable to both FAIRification of existing data or de novo data collection. In both cases, you will perform the following steps (in different order):
@@ -74,7 +74,7 @@ Compile all the information of (meta)data elements, (meta)data values, and (meta
 
 If you are not the original creator of the data, if possible, try to get the creator involved to help with the questions you may have.
 
-For detailed information about this step, visit [Metroline Step: Assess availability of your metadata]({{site.baseurl}}/metroline_steps/assess_availability_of_your_metadata).
+For detailed information about this step, visit [FAIR step: Assess availability of your metadata]({{site.baseurl}}/metroline_steps/assess_availability_of_your_metadata).
 
 #### a) For existing (meta)data
 Locate all relevant sources in which the (meta)data is stored. You can compile the information in a spreadsheet, as shown in the example below, including the following:
@@ -164,7 +164,7 @@ Below are listed some of the resources you could explore:
 You can find more about metadata standards and ontologies at the following link: [Links and Additional reading - How to FAIR](https://howtofair.dk/links-additional-reading/#more-on-metadata-standards-and-ontologies-).
 
 If you find a codebook or standard that might fit your (meta)data, check if the definitions are compliant with the ones in your data. Are the value ranges correct? How well does it match your (meta)data elements? In the best case, you find a resource that fully matches your (meta)data. It could also be the case, that you find a partially matching standard, or none. Depending on the outcome of the search, do one of the following:
-* If you **find a fully compatible codebook or metadata standard**, apply it directly. You can find more relevant information in the Metroline step [Apply (meta)data model]({{site.baseurl}}/metroline_steps/apply_metadata_model).
+* If you **find a fully compatible codebook or metadata standard**, apply it directly. You can find more relevant information in the FAIR step [Apply (meta)data model]({{site.baseurl}}/metroline_steps/apply_metadata_model).
 * If you find a **partial match**, use the relevant elements and document any modifications for missing components. For the missing components, also proceed to step [Check (meta)data semantics](#step-3---check-and-improve-metadata-semantics).
 * If **no suitable standard exists**, proceed to the step [Check (meta)data semantics](#step-3---check-and-improve-metadata-semantics), where you will define and structure metadata elements to ensure consistency and interoperability.
 
@@ -217,19 +217,19 @@ For example, we split the element Creator into Creator Name and Creator Identifi
 
 {% include how-to-summary-start.html
    number="4"
-   title="Go to the next Metroline Step"
+   title="Go to the next FAIR step"
    summary="Use the resulting codebook or clearly defined metadata elements to continue with creating or reusing a semantic model, registering structural metadata or directly applying a suitable model if one has already been identified."
 %}
 
 Congratulations, you have now successfully analysed your (meta)data semantics. You should now have a set of data elements (variables) with clear and unambiguous semantics - a codebook. For metadata, you should be left with a set of clearly defined metadata elements.
 
 From here, there are three possible next steps, depending on your needs:
-* [Metroline Step: Create or reuse a semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model). This step uses work done in this step as a basis to find correct ontologies that can be coupled to your data elements.
-* [Metroline Step: Register structural metadata]({{site.baseurl}}/metroline_steps/register_structural_metadata). If you first want to make your codebook available, you can do so in this step.
-* [Metroline Step: Apply (meta)data model]({{site.baseurl}}/metroline_steps/apply_metadata_model). If you’ve found a fully compatible semantic model that wasn’t included with your dataset or you were starting with new data collection, you can skip model creation and directly apply it to your (meta)data.
+* [FAIR step: Create or reuse a semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model). This step uses work done in this step as a basis to find correct ontologies that can be coupled to your data elements.
+* [FAIR step: Register structural metadata]({{site.baseurl}}/metroline_steps/register_structural_metadata). If you first want to make your codebook available, you can do so in this step.
+* [FAIR step: Apply (meta)data model]({{site.baseurl}}/metroline_steps/apply_metadata_model). If you’ve found a fully compatible semantic model that wasn’t included with your dataset or you were starting with new data collection, you can skip model creation and directly apply it to your (meta)data.
 
 {% include info-box.html type="example" title="Example - part 5" text="
-Great job! After checking and improving our metadata semantics, we can now move to the next Metroline step.
+Great job! After checking and improving our metadata semantics, we can now move to the next FAIR step.
 "%}
 
 

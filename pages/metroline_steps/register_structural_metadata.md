@@ -13,7 +13,7 @@ permalink: /metroline_steps/register_structural_metadata
 > {{ current_step.summary }}
 
 ## Short description 
-Structural metadata (previously introduced on [Metroline Step: Assess availability of your metadata]({{site.baseurl}}/metroline_steps/assess_availability_of_your_metadata)) includes information about what data is collected and its format (e.g. “birth date” - YYYYMMDD) and, if applicable, the code systems and values applied. Similar to how an index at the beginning of a book refers to all its chapters and pages, it gives the reader an idea about the content and its definitions. For data resources, this is typically referred to as the **codebook** or **data dictionary**. You can find more information about how to generate one on [Metroline Step: Analyse data semantics]({{site.baseurl}}/metroline_steps/analyse_data_semantics).
+Structural metadata (previously introduced on [FAIR step: Assess availability of your metadata]({{site.baseurl}}/metroline_steps/assess_availability_of_your_metadata)) includes information about what data is collected and its format (e.g. “birth date” - YYYYMMDD) and, if applicable, the code systems and values applied. Similar to how an index at the beginning of a book refers to all its chapters and pages, it gives the reader an idea about the content and its definitions. For data resources, this is typically referred to as the **codebook** or **data dictionary**. You can find more information about how to generate one on [FAIR step: Analyse data semantics]({{site.baseurl}}/metroline_steps/analyse_data_semantics).
 
 Once you’ve created this codebook, you should consider making it available to ensure clarity, usability and trust in your dataset. This step helps you select data repositories that fit your research domain and points to tools that can further increase the FAIRness of your structural metadata.
 
@@ -28,7 +28,7 @@ In other words, this step:
 * **Enhances reusability.** By clearly describing the data elements, the data can be reused in the future by yourself or by other projects with different research objectives.
 * **Improves reproducibility.** Metadata about the structure of your data provides insight into how the original data was structured, even if the original data is no longer available.
 
-Keep in mind your [FAIRification objectives]({{site.baseurl}}/metroline_steps/define_fairification_objectives). Structural metadata can support subsequent FAIRification activities, such as development of semantic models (see e.g. [FAIR Metroline Step: Create or reuse a semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model)), by making data structures and definitions available to others.
+Keep in mind your [FAIRification objectives]({{site.baseurl}}/metroline_steps/define_fairification_objectives). Structural metadata can support subsequent FAIRification activities, such as development of semantic models (see e.g. [FAIR step: Create or reuse a semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model)), by making data structures and definitions available to others.
 
 ## How to
 {% include how-to-summary-start.html
@@ -38,7 +38,7 @@ Keep in mind your [FAIRification objectives]({{site.baseurl}}/metroline_steps/de
 %}
 
 
-For more information on how to choose which data elements to collect and how to create the codebook, see the following pages: [Metroline Step: Apply common data elements]({{site.baseurl}}/metroline_steps/apply_common_data_elements), [Create a Codebook](https://ddialliance.org/create-a-codebook) and [Metroline Step: Analyse data semantics]({{site.baseurl}}/metroline_steps/analyse_data_semantics).
+For more information on how to choose which data elements to collect and how to create the codebook, see the following pages: [FAIR step: Apply common data elements]({{site.baseurl}}/metroline_steps/apply_common_data_elements), [Create a Codebook](https://ddialliance.org/create-a-codebook) and [FAIR step: Analyse data semantics]({{site.baseurl}}/metroline_steps/analyse_data_semantics).
 
 The information you need to provide in your metadata is largely defined by the community you are part of and can vary significantly between research domains. 
 
@@ -195,7 +195,7 @@ A group of Data Stewards conducted a campus-wide survey to assess current data m
    summary="Select an appropriate repository for publishing your codebook based on the project context and FAIR objectives."
 %}
 
-Once the codebook is ready (see [Metroline Step: Analyse data semantics]({{site.baseurl}}/metroline_steps/analyse_data_semantics)), you can determine where and how it should be published. Depending on the research domain or data type, repository requirements and metadata standards may already influence how structural metadata is collected and formatted earlier in the research lifecycle. Structural metadata can be published in various forms, and the most suitable option often depends on the context of the research project and the [FAIRification objectives]({{site.baseurl}}/metroline_steps/define_fairification_objectives).
+Once the codebook is ready (see [FAIR step: Analyse data semantics]({{site.baseurl}}/metroline_steps/analyse_data_semantics)), you can determine where and how it should be published. Depending on the research domain or data type, repository requirements and metadata standards may already influence how structural metadata is collected and formatted earlier in the research lifecycle. Structural metadata can be published in various forms, and the most suitable option often depends on the context of the research project and the [FAIRification objectives]({{site.baseurl}}/metroline_steps/define_fairification_objectives).
 
 For certain projects, it might be practical to publish the codebook together with the research data in a repository, creating a cohesive and accessible package. However, in some projects where data cannot be published (e.g. due to privacy concerns, legal restrictions, or intellectual property rights), it is appropriate to publish the codebook independently in a specialised catalogue, such as an {% include toolassemblies/show-badges.html ids="art-decor" %} instance hosted by Nictiz.
 
@@ -303,7 +303,7 @@ Using [CSV on the web](https://csvw.org/), a vocabulary designed to enhance meta
 The next step is to make this JSON file available. It can remain within the same data collection and/or be hosted elsewhere, such as on GitHub or a JSON hosting service. When the structural metadata is made available separately from the dataset itself, make sure that clear and maintained links to it are included in the dataset’s resource-level metadata.
 
 Guidance on maintaining metadata integrity can be found in the following Metroline resources: 
-[Metroline Step: Assess availability of your metadata]({{site.baseurl}}/metroline_steps/assess_availability_of_your_metadata) and [Metroline Step: Register resource level metadata]({{site.baseurl}}/metroline_steps/register_resource_level_metadata).
+[FAIR step: Assess availability of your metadata]({{site.baseurl}}/metroline_steps/assess_availability_of_your_metadata) and [FAIR step: Register resource level metadata]({{site.baseurl}}/metroline_steps/register_resource_level_metadata).
 {% endcapture %}
 
 {% include info-box.html type="example" title="Example" text=infobox_text2 %}

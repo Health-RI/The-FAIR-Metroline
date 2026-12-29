@@ -24,7 +24,7 @@ analyse_data_semantics:
       D -->|No| F["Compile information"]
       F --> J
       E --> G["Congrats!<br>You have a set of clearly<br>defined (meta)data elements!"]
-      G --> H["Go to the next Metroline Step:<br>a) Create or reuse semantic (meta)data model<br>OR<br>b) Register structural metadata"]
+      G --> H["Go to the next FAIR step:<br>a) Create or reuse semantic (meta)data model<br>OR<br>b) Register structural metadata"]
 
       B -->|de novo data collection| I["Compile information"]
       I --> J["Check for an existing<br>standard/codebook b)"]
@@ -34,7 +34,7 @@ analyse_data_semantics:
 
       L -->|Partially compatible| M["Use the items included<br>in the standard/codebook"]
       M -->|For remaining items| E
-      L -->|Fully compatible| N["Go to the next Metroline Step:<br>Apply (meta)data model"]
+      L -->|Fully compatible| N["Go to the next FAIR step:<br>Apply (meta)data model"]
 
       linkStyle 0 stroke:#c00,stroke-width:4px;
       linkStyle 1 stroke:#c00,stroke-width:4px;
@@ -49,10 +49,10 @@ analyse_data_semantics:
       click C "#a-for-existing-metadata-1"
       click E "#step-check-and-improve-metadata-semantics"
       click F "#a-for-existing-metadata"
-      click H "#step-go-to-the-next-metroline-step"
+      click H "#step-go-to-the-next-fair-step"
       click I "#b-in-case-you-are-aiming-to-collect-fair-metadata-from-the-start"
       click J "#b-for-new-metadata"
-      click N "#step-go-to-the-next-metroline-step"
+      click N "#step-go-to-the-next-fair-step"
 
 use_case_evaluate_fairness:
   - id: graph1

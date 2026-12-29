@@ -87,9 +87,9 @@ _**Example:** Eva decides to update her Data Management Plan because it's crucia
 
 
 You are now ready to take the next step with your metadata: 
-* **Share or publish your metadata.** [Metroline Step: Register resource level metadata]({{site.baseurl}}/metroline_steps/register_resource_level_metadata) 
+* **Share or publish your metadata.** [FAIR step: Register resource level metadata]({{site.baseurl}}/metroline_steps/register_resource_level_metadata) 
 * **Expand your metadata to include domain specific metadata.** [Domain-specific metadata schema development](https://health-ri.atlassian.net/wiki/spaces/FSD/pages/545783826)
-* **follow a semantic model to describe your metadata (under construction.** [Metroline Step: Create or reuse a semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model) )
+* **follow a semantic model to describe your metadata (under construction.** [FAIR step: Create or reuse a semantic (meta)data model]({{site.baseurl}}/metroline_steps/create_or_reuse_a_semantic_model) )
 
 
 {% include how-to-summary-end.html %}

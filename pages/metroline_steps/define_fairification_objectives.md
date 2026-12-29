@@ -75,7 +75,7 @@ Consider the impact of your FAIRification efforts early on to ensure your object
    summary="Determine the appropriate level of FAIRification for your project through a pre-assessment, balancing effort with the complexity and goals of your data."
 %}
 
-Decide on the desired FAIR level for your project or study. Conducting a pre-FAIR assessment (see [Metroline step: Pre-FAIR Assessment]({{site.baseurl}}/metroline_steps/pre_fair_assessment)) helps to determine whether a lightweight FAIR approach (e.g. improving from non-structured to structured metadata) or a more extensive one (e.g. transforming a relational database into fully ontologised linked data) is suitable for your needs.
+Decide on the desired FAIR level for your project or study. Conducting a pre-FAIR assessment (see [FAIR step: Pre-FAIR Assessment]({{site.baseurl}}/metroline_steps/pre_fair_assessment)) helps to determine whether a lightweight FAIR approach (e.g. improving from non-structured to structured metadata) or a more extensive one (e.g. transforming a relational database into fully ontologised linked data) is suitable for your needs.
 
 
 {% include how-to-summary-end.html %}
@@ -101,7 +101,7 @@ Identify the resources you will need to complete your FAIRification process and 
    summary="Translate your FAIRification goals into a concrete, actionable plan by specifying steps, resources and research-driven motivations."
 %}
 
-Organise and describe the steps and resources identified in the previous step necessary for reaching your FAIRification objective(s). This can be a separate plan (see [Metroline Step: Design Solution Plan]({{site.baseurl}}/metroline_steps/design_solution_plan)) or part of your Data Management Plan (DMP). Make sure to formulate your FAIRification objectives as specifically as possible and, where possible, incorporate research questions. For example:
+Organise and describe the steps and resources identified in the previous step necessary for reaching your FAIRification objective(s). This can be a separate plan (see [FAIR step: Design Solution Plan]({{site.baseurl}}/metroline_steps/design_solution_plan)) or part of your Data Management Plan (DMP). Make sure to formulate your FAIRification objectives as specifically as possible and, where possible, incorporate research questions. For example:
 * I require interoperable data, because I need to connect two different datasets to answer question X;
 * I want to make my data more findable for researchers in my field by publishing it in repository Z.
 

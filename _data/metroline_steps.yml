@@ -119,7 +119,7 @@
   fair: [A]
 - id: 8
   title: Assess availability of your metadata
-  summary: Metadata describes a resource, like a book’s title and author or a photo’s date and location, which help with organization and discovery of that resource. This Metroline step describes the types of metadata, where you can find them for your resource, and how to improve their quality. Filling metadata gaps enhances a resource’s visibility and reusability.
+  summary: Metadata describes a resource, like a book’s title and author or a photo’s date and location, which help with organization and discovery of that resource. This FAIR step describes the types of metadata, where you can find them for your resource, and how to improve their quality. Filling metadata gaps enhances a resource’s visibility and reusability.
   one_liner: "Identify, evaluate and improve the completeness and quality of metadata to ensure it is accurate, consistent and ready for reuse and publication."
   url: metroline_steps/assess_availability_of_your_metadata
   icon: ":books:"
@@ -291,7 +291,7 @@
   fair: [I]
 - id: 17
   title: Obtain informed consent
-  summary: To ensure your data and materials can be reused in the future, your subject information sheet (SIS) and informed consent form (ICF) must address reuse. This Metroline step provides consideration and resources for preparing your SIS and ICF.
+  summary: To ensure your data and materials can be reused in the future, your subject information sheet (SIS) and informed consent form (ICF) must address reuse. This FAIR step provides consideration and resources for preparing your SIS and ICF.
   one_liner: "Design informed consent materials that enable ethical, legal and FAIR-compliant data collection, sharing and reuse."
   url: metroline_steps/obtain_informed_consent
   icon: ":person_red_hair:"
@@ -351,7 +351,7 @@
   fair: [A, I]
 - id: 21
   title: Define access conditions
-  summary: When making health care data FAIR, data holders have to keep the balance between making data accessible for reuse and protecting personal information of subjects present in the data. This Metroline step helps you pick the appropriate access level to your data and publish the necessary information in the metadata.
+  summary: When making health care data FAIR, data holders have to keep the balance between making data accessible for reuse and protecting personal information of subjects present in the data. This FAIR step helps you pick the appropriate access level to your data and publish the necessary information in the metadata.
   one_liner: "Define and document the conditions under which data can be accessed and reused, including access levels, policies, licences and agreements, ensuring compliance with legal, ethical and FAIR requirements."
   url: metroline_steps/define_access_conditions
   icon: ":closed_lock_with_key:"

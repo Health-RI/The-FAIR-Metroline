@@ -34,7 +34,7 @@ The tools we plan to integrate in our resource based on our collaboration with t
 
 {% include collaborations/future-tools-cards.html %}
 
-We invite you to collaborate with us as we continue to enhance and refine the various FAIR Metroline phases.
+We invite you to collaborate with us as we continue to enhance and refine the various FAIR steps.
 Read more about the FAIR Metroline development process and see the section below on the many ways you can
 contribute to this initiative.
 

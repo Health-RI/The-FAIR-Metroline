@@ -35,7 +35,7 @@ be published under restricted access, requiring explicit approval.
 Ideally, accessibility is specified in such a way that it is [understandable by humans and machines](https://www.go-fair.org/fair-principles/r1-1-metadata-released-clear-accessible-data-usage-license/), allowing machines 
 to perform an appropriate action. Machine-readibility can be partly accomplished by specifying the accessibility in the metadata.
 
-Note that this Metroline step does _not_ describe the process of evaluating whether a data access request matches the defined 
+Note that this FAIR step does _not_ describe the process of evaluating whether a data access request matches the defined 
 access and reuse conditions. This process is quite complex and can vary per institute. To inquire about institute-specific 
 procedures for the different Dutch University Medical Centers, please find specific contact details at the [ELSI Serivcedesk](https://elsi.health-ri.nl/instituutspecifieke-informatie).
 
@@ -46,7 +46,7 @@ and reused both by humans and machines.
 
 Establishing a Data Access Policy or Protocol for your data is an important aspect of data stewardship and should ideally be done at the start of the project. 
 One reason for this is that, in many cases, patients have to provide informed consent for data sharing and reuse prior to the start of data collection (see also 
-[Metroline Step: Obtain informed consent]({{site.baseurl}}/metroline_steps/obtain_informed_consent)). The data access and sharing policy of your study should be 
+[FAIR step: Obtain informed consent]({{site.baseurl}}/metroline_steps/obtain_informed_consent)). The data access and sharing policy of your study should be 
 tailored to your project and it should take the Data Governance Policy of your institute into account. It is also a core requirement in the study’s Data Management Plan (DMP).  
 
 ## How to
@@ -54,7 +54,7 @@ This How-to section is an overview of steps that can be taken to specify access 
 These conditions may range from open access with an appropriate usage licence to controlled access governed by a data access policy, 
 with reuse conditions defined in a data usage agreement.
 
-The exact execution of this Metroline step very much depends on the specific case/data for which access conditions have to be defined. 
+The exact execution of this FAIR step very much depends on the specific case/data for which access conditions have to be defined. 
 It is advised to consult your local data stewardship support to figure out the best strategy.
 
 In addition, as stated in the Short description, metadata that accompanies your data should always be published open access. 
@@ -62,9 +62,9 @@ Regardless of the sensitivity level assigned to the data, metadata should always
 as it typically does not contain personal or sensitive information, unlike the data itself. Publishing metadata ensures that the existence of the dataset is Findable, 
 even if access to the data itself is restricted. This practice aligns with the [FAIR principles](https://www.go-fair.org/fair-principles/), particularly the "Findable" and "Accessible".
 
-For information on how to register metadata, see [Metroline Step: Assess availability of your metadata]({{site.baseurl}}/metroline_steps/assess_availability_of_your_metadata), 
-[Metroline Step: Register resource level metadata]({{site.baseurl}}/metroline_steps/register_resource_level_metadata), 
-[Metroline Step: Register structural metadata]({{site.baseurl}}/metroline_steps/register_structural_metadata).
+For information on how to register metadata, see [FAIR step: Assess availability of your metadata]({{site.baseurl}}/metroline_steps/assess_availability_of_your_metadata), 
+[FAIR step: Register resource level metadata]({{site.baseurl}}/metroline_steps/register_resource_level_metadata), 
+[FAIR step: Register structural metadata]({{site.baseurl}}/metroline_steps/register_structural_metadata).
 
 {% include how-to-summary-start.html
    number="1"
@@ -92,7 +92,7 @@ To do that be sure to identify any aspects that affect data sharing:
     Some data providers might have limitations or conditions on the access of their data (e.g. repository’s term of service, 
     such as [Netherlands Cancer Registry](https://iknl.nl/international/data-request)).
     - Informed consent if the study collected participants’ data. Publishing personal data or sharing it for purpose of reuse must be covered in the Informed Consent.
-    See also [Metroline Step: Obtain informed consent]({{site.baseurl}}/metroline_steps/obtain_informed_consent).
+    See also [FAIR step: Obtain informed consent]({{site.baseurl}}/metroline_steps/obtain_informed_consent).
     - Public or legitimate interest can be also used as a legal base to share personal data, as long as the data access 
     is compliant with appropriate privacy protection regulations and does not override the interests and rights of data subjects
     ([GDPR Art. 6 (f)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02016R0679-20160504)). <br>
@@ -161,7 +161,7 @@ from Radboud Universiteit, to help you decide which access level is suitable for
 support (e.g. data steward) in case you have difficulties choosing the appropriate access level for your data.
 
 Make sure that the decided level of data accessibility aligns with the established FAIR objectives 
-(see [Metroline Step: Define FAIRification objectives]({{site.baseurl}}/metroline_steps/define_fairification_objectives)).
+(see [FAIR step: Define FAIRification objectives]({{site.baseurl}}/metroline_steps/define_fairification_objectives)).
 
 
 {% include how-to-summary-end.html %}

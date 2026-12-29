@@ -13,11 +13,11 @@ permalink: /metroline_steps/transform_and_expose_fair_metadata
 > {{ current_step.summary }}
 
 ## Short description 
-Before following this step, make sure you have already mapped your data and metadata to appropriate (meta)data schemas, as described in [Metroline Step: Apply (meta)data model](/metroline_steps/apply_metadata_model).
+Before following this step, make sure you have already mapped your data and metadata to appropriate (meta)data schemas, as described in [FAIR step: Apply (meta)data model](/metroline_steps/apply_metadata_model).
 
 This step guides you through **transforming and exposing** both your **data** and **metadata**. These are two closely related but distinct processes. While the semantic models, tools, and storage methods differ (metadata is usually made publicly accessible, while data often remains restricted due to privacy or sensitivity), both transformations are essential to make your resource FAIRer.
 
-**Transforming** involves converting your mapped (meta)data into standardized [RDF](https://www.w3.org/TR/rdf12-concepts/) format. For metadata describing datasets, this typically means using RDF vocabularies such as [DCAT](https://www.w3.org/TR/vocab-dcat-3/), a widely adopted schema for expressing dataset metadata in catalogs. Although DCAT modeling is introduced in the [Metroline Step: Apply (meta)data model](/metroline_steps/apply_metadata_model), this step focuses on the actual transformation and the preparation of your (meta)data for publication.
+**Transforming** involves converting your mapped (meta)data into standardized [RDF](https://www.w3.org/TR/rdf12-concepts/) format. For metadata describing datasets, this typically means using RDF vocabularies such as [DCAT](https://www.w3.org/TR/vocab-dcat-3/), a widely adopted schema for expressing dataset metadata in catalogs. Although DCAT modeling is introduced in the [FAIR step: Apply (meta)data model](/metroline_steps/apply_metadata_model), this step focuses on the actual transformation and the preparation of your (meta)data for publication.
 
 {% include info-box.html type="info" title="Why use RDF for your (meta)data?" text="
 * **Interoperability.** Uses shared vocabularies so your (meta)data can connect seamlessly with other datasets.
@@ -33,8 +33,8 @@ While RDF may be more effort than a simple table, it is especially valuable when
 By following this step, you put the FAIR principles into practice with practical advice and tools to improve the reusability and interoperability of your metadata and data. This ensures that it can be effectively matched and reused within the scientific community and beyond.
 
 ## Why is this step important
-Transforming and exposing your (meta)data in this way makes it FAIR-ready and visible to others under your chosen access conditions (see [Metroline Step: Define access conditions](/metroline_steps/define_access_conditions)). Building on the metadata model from the 
-[Metroline Step: Apply (meta)data model](/metroline_steps/apply_metadata_model), you share your resource in a standardised, machine-readable format. This increases its findability, accessibility and reuse.
+Transforming and exposing your (meta)data in this way makes it FAIR-ready and visible to others under your chosen access conditions (see [FAIR step: Define access conditions](/metroline_steps/define_access_conditions)). Building on the metadata model from the 
+[FAIR step: Apply (meta)data model](/metroline_steps/apply_metadata_model), you share your resource in a standardised, machine-readable format. This increases its findability, accessibility and reuse.
 
 In other words, this step:
 * **Increases findability.** By representing your (meta)data in RDF and publishing it via trusted catalogues or FAIR Data Points, it becomes part of a searchable ecosystem. Researchers can locate it through precise queries, even if they are looking for specific variables or concepts. Without this, your resource may remain invisible outside your own project.
@@ -52,7 +52,7 @@ This how-to provides guidance for transforming, storing and exposing data (steps
    summary="Convert mapped data into a standardised, machine-readable representation, typically RDF, using an appropriate semantic model and a transformation approach suited to the source format and available expertise."
 %}
 
-Before you can expose your data in a FAIR way, you first need to transform it into a standardised, machine-readable format using semantic models that you previously applied in the step [Metroline Step: Apply (meta)data model](/metroline_steps/apply_metadata_model). This often means converting tabular or structured data into RDF. The right tool for transforming data depends on your source format and your technical skills.
+Before you can expose your data in a FAIR way, you first need to transform it into a standardised, machine-readable format using semantic models that you previously applied in the step [FAIR step: Apply (meta)data model](/metroline_steps/apply_metadata_model). This often means converting tabular or structured data into RDF. The right tool for transforming data depends on your source format and your technical skills.
 
 {% include info-box.html type="example" title="Examples" text="
 * **[OpenRefine](/openrefine) – [RDF Transform extension](https://github.com/AtesComp/rdf-transform).** Offers a user-friendly, graphical user interface (GUI), way to transform project data into RDF. OpenRefine supports file types like tab separated (TSV), comma separated (CSV), Excel (XLS, XLSX), JSON, XML, RDF as XML, and Google spreadsheets. 

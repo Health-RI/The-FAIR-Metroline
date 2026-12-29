@@ -124,7 +124,7 @@ layout: page
 <section class="tp-section">
   <h2>Where it fits in the FAIR Metroline</h2>
   {% if page.metroline_steps.size > 0 %}
-  <h3 class="tp-label tp-subhead">Metroline steps</h3>
+  <h3 class="tp-label tp-subhead">FAIR steps</h3>
   <div class="tp-cards">
     {% for st in page.metroline_steps %}<a class="tp-card" href="{{ st.url | relative_url }}"><span class="tp-card-icon" aria-hidden="true">{{ st.icon }}</span><strong>{{ st.title }}</strong></a>{% endfor %}
   </div>

@@ -3,11 +3,11 @@
   Per prerequisite (status: prerequisite in _data/use-cases/<id>.yml):
     text         one sentence, always shown (falls back to short_description, then title)
     description  optional, shown when the item is expanded
-    step_ids     optional Metroline step ids, shown as guidance links (step_id also works)
+    step_ids     optional FAIR step ids, shown as links (step_id also works)
     tool_ids     optional tool ids, shown as tool badges
     links        optional list of {label, url}
   An item only expands when it has something beyond its sentence; the expanded part
-  reuses the "Guidance steps" card from timeline.html (.tool-item), without icon and title.
+  reuses the "FAIR steps" card from timeline.html (.tool-item), without icon and title.
   Usage: {% include use-case-prerequisites.html prerequisites=prerequisites %}
 {% endcomment %}
 {% if include.prerequisites.size > 0 %}
@@ -17,7 +17,7 @@
     {% for p in include.prerequisites %}
     {% assign text = p.text | default: p.short_description | default: p.title %}
 
-    {% comment %} Metroline steps from step_ids (list) or step_id (single), compared as strings {% endcomment %}
+    {% comment %} FAIR steps from step_ids (list) or step_id (single), compared as strings {% endcomment %}
     {% assign wanted = p.step_ids | join: "," | split: "," %}
     {% if p.step_id %}{% assign wanted = p.step_id | append: "" | split: "," %}{% endif %}
     {% assign steps = "" | split: "" %}
@@ -35,7 +35,7 @@
       {% if has_more %}
       <details>
         <summary><span class="prereq-text">{{ text }}</span><span class="prereq-chevron" aria-hidden="true"></span></summary>
-        {% comment %} Same element as a "Guidance steps" item in timeline.html, without icon and title {% endcomment %}
+        {% comment %} Same element as a "FAIR steps" item in timeline.html, without icon and title {% endcomment %}
         <div class="prereq-more tool-item resource-step">
           <div class="tool-info">
             {% if p.description %}<p>{{ p.description }}</p>{% endif %}
@@ -44,7 +44,7 @@
             {{ step.one_liner }}
             {% endif %}
             <a href="{{ step.url | prepend: '/' | relative_url }}" class="tool-link">
-              <i class="fas fa-arrow-right"></i> View step details
+              <i class="fas fa-arrow-right"></i> View FAIR step details
             </a>
             {% endfor %}
             {% for l in p.links %}

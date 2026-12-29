@@ -15,7 +15,7 @@ permalink: /metroline_steps/data_access_and_retrieval
 ## Short description 
 Data must be acquired responsibly and efficiently. This includes identifying how to access and retrieve the data and how to ensure the data meets legal, ethical, and technical requirements. This page outlines the steps and considerations involved in acquiring data.
 
-This guidance is written from the perspective of a data user (data re-user), for example, a researcher aiming to find and obtain existing datasets for analysis or FAIRification. It complements the [Metroline step: Define access conditions]({{site.baseurl}}/metroline_steps/define_access_conditions), which is written from the perspective of a data holder who determines how data can be shared.
+This guidance is written from the perspective of a data user (data re-user), for example, a researcher aiming to find and obtain existing datasets for analysis or FAIRification. It complements the [FAIR step: Define access conditions]({{site.baseurl}}/metroline_steps/define_access_conditions), which is written from the perspective of a data holder who determines how data can be shared.
 
 This page outlines the steps and considerations involved in acquiring data.
 
@@ -52,7 +52,7 @@ When possible, choose sources that:
   * Use of controlled vocabularies or ontologies where applicable
   * Clear provenance and licensing information
 
-  Where possible, consult FAIR maturity indicators or assessment tools (see [Metroline step: Pre-FAIR assessment]({{site.baseurl}}/metroline_steps/pre_fair_assessment)) to evaluate how well a dataset aligns with FAIR principles.
+  Where possible, consult FAIR maturity indicators or assessment tools (see [FAIR step: Pre-FAIR assessment]({{site.baseurl}}/metroline_steps/pre_fair_assessment)) to evaluate how well a dataset aligns with FAIR principles.
 
 {% include info-box.html type="info" title="What if the source does not provide a PID?" text="
 If the source does not have a PID, for instance in case of extractions of electronic health or patient records, you can share the queries used to extract the data. In that case, others can use the queries to replicate the dataset. 
@@ -83,7 +83,7 @@ Depending on the access level and sensitivity, you may need:
 * Ethics board or data access committee clearance
 * Legal agreements such as Data Agreements (e.g. Processing, Transfer, Usage, Sharing etc.). In addition, independent of licenses or agreements, data may be subject to applicable legislation (e.g. GDPR for personal data), which must be assessed before access or transfer.
 
-If you would like to know more about Access conditions and how they are defined, please refer to [Metroline step: Define access conditions]({{site.baseurl}}/metroline_steps/define_access_conditions).
+If you would like to know more about Access conditions and how they are defined, please refer to [FAIR step: Define access conditions]({{site.baseurl}}/metroline_steps/define_access_conditions).
 
 {% include info-box.html type="example" title="Example - step 2" text="
 The researcher discovers that the dataset is non-public and must submit an application to a data access committee and sign a Data Use Agreement before access is granted.

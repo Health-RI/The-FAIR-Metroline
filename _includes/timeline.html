@@ -173,7 +173,7 @@
 
           {% if step_resources.size > 0 %}
           <div class="tool-list guidance-list">
-            <h4>Guidance steps</h4>
+            <h4>FAIR steps</h4>
             <div class="tools">
               {% for step_resource in step_resources %}
               <div class="tool-item resource-step">
@@ -185,7 +185,7 @@
                   {{ step_resource.one_liner }}
                   {% endif %}
                   <a href="{{ step_resource.url | prepend: '/' }}" class="tool-link">
-                    <i class="fas fa-arrow-right"></i> View step details
+                    <i class="fas fa-arrow-right"></i> View FAIR step details
                   </a>
                   {% endif %}
                 </div>
