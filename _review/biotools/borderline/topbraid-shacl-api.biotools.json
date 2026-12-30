@@ -1,0 +1,59 @@
+{
+  "name": "TopBraid SHACL API",
+  "biotoolsID": "topbraid_shacl_api",
+  "description": "TopBraid SHACL API can validate RDF graphs using SHACL constraints. It is useful when checking that semantic models and transformed metadata conform to expected shapes.",
+  "homepage": "https://github.com/TopQuadrant/shacl",
+  "toolType": [
+    "Library",
+    "Command-line tool",
+    "Ontology",
+    "Workflow"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3366",
+      "term": "Data integration and warehousing"
+    },
+    {
+      "uri": "http://edamontology.org/topic_0089",
+      "term": "Ontology and terminology"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_2428",
+          "term": "Validation"
+        }
+      ]
+    }
+  ],
+  "cost": "Commercial",
+  "accessibility": "Restricted access",
+  "documentation": [
+    {
+      "url": "https://github.com/TopQuadrant/shacl#readme",
+      "type": [
+        "General"
+      ]
+    }
+  ],
+  "download": [
+    {
+      "url": "https://github.com/TopQuadrant/shacl/releases",
+      "type": "Downloads page"
+    }
+  ],
+  "link": [
+    {
+      "url": "https://github.com/TopQuadrant/shacl/issues",
+      "type": [
+        "Issue tracker"
+      ]
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}

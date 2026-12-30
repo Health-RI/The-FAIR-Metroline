@@ -1,0 +1,66 @@
+{
+  "name": "ART-DECOR",
+  "biotoolsID": "art-decor",
+  "description": "ART-DECOR can be used to publish structured metadata about datasets, including data elements and codebooks.",
+  "homepage": "https://art-decor.org/",
+  "toolType": [
+    "Web application",
+    "Database portal",
+    "Suite",
+    "Workbench"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3379",
+      "term": "Preclinical and clinical studies"
+    },
+    {
+      "uri": "http://edamontology.org/topic_3325",
+      "term": "Rare diseases"
+    },
+    {
+      "uri": "http://edamontology.org/topic_3063",
+      "term": "Medical informatics"
+    },
+    {
+      "uri": "http://edamontology.org/topic_0089",
+      "term": "Ontology and terminology"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_3096",
+          "term": "Editing"
+        },
+        {
+          "uri": "http://edamontology.org/operation_2422",
+          "term": "Data retrieval"
+        }
+      ]
+    }
+  ],
+  "license": "GPL-3.0",
+  "cost": "Free of charge",
+  "accessibility": "Open access",
+  "documentation": [
+    {
+      "url": "https://docs.art-decor.org/",
+      "type": [
+        "General"
+      ]
+    }
+  ],
+  "link": [
+    {
+      "url": "https://art-decor.org/ad/#/home",
+      "type": [
+        "Other"
+      ]
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}

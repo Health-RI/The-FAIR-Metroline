@@ -1,0 +1,76 @@
+{
+  "name": "DMPonline",
+  "biotoolsID": "dmponline",
+  "description": "DMPonline is a web tool for writing data management plans (DMPs), run by the Digital Curation Centre (DCC) at the University of Edinburgh. After you answer a few questions about your funder and organisation, it shows the matching template, with guidance and example answers from funders and institutions. You can write a plan with collaborators, share it for feedback, publish it as a public DMP and export it in several formats. DMPonline is free for all researchers; subscribing organisations, including several Dutch universities and UMCs, add their own templates, guidance and branding and can harvest plans through an API that follows the RDA DMP Common Standard. It runs on the open-source DMPRoadmap software, developed jointly by the DCC and the University of California Curation Center (UC3).",
+  "homepage": "https://dmponline.dcc.ac.uk/",
+  "toolType": [
+    "Web application",
+    "Web API",
+    "Web service"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3571",
+      "term": "Data governance"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_3096",
+          "term": "Editing"
+        }
+      ]
+    }
+  ],
+  "license": "AGPL-3.0",
+  "cost": "Free of charge",
+  "accessibility": "Open access",
+  "documentation": [
+    {
+      "url": "https://dmponline.dcc.ac.uk/help",
+      "type": [
+        "General"
+      ]
+    }
+  ],
+  "download": [
+    {
+      "url": "https://github.com/DMPRoadmap/roadmap/releases",
+      "type": "Downloads page"
+    }
+  ],
+  "link": [
+    {
+      "url": "https://github.com/DMPRoadmap/roadmap",
+      "type": [
+        "Repository"
+      ]
+    },
+    {
+      "url": "https://github.com/DMPRoadmap/roadmap/issues",
+      "type": [
+        "Issue tracker"
+      ]
+    }
+  ],
+  "otherID": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.7073740"
+    }
+  ],
+  "credit": [
+    {
+      "name": "Digital Curation Centre (DCC)",
+      "typeEntity": "Institute",
+      "typeRole": [
+        "Provider"
+      ]
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "name": "LEAF",
+  "biotoolsID": "leaf",
+  "description": "LEAF (Lightweight Equipment Adapter Framework) is open-source software from Wageningen University & Research for collecting data and metadata directly from research equipment such as bioreactors and other lab instruments. For each type of equipment an adapter reads the manufacturer's output, converts it into one common structure (InfluxDB line protocol by default) and sends it via MQTT to an endpoint you choose, so data are available while an experiment runs instead of being exported by hand afterwards. LEAF is installed as a desktop app or as a Python package, and ready-made adapters are listed in an online marketplace. The optional OAK backend (MQTT broker, time-series database and Grafana dashboards) can be run yourself or as a managed service.",
+  "homepage": "https://leaf-framework.org/",
+  "toolType": [
+    "Web application",
+    "Workbench",
+    "Database portal"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3379",
+      "term": "Preclinical and clinical studies"
+    },
+    {
+      "uri": "http://edamontology.org/topic_3366",
+      "term": "Data integration and warehousing"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_2409",
+          "term": "Data handling"
+        },
+        {
+          "uri": "http://edamontology.org/operation_3434",
+          "term": "Conversion"
+        }
+      ]
+    }
+  ],
+  "license": "MPL-2.0",
+  "cost": "Free of charge",
+  "documentation": [
+    {
+      "url": "https://leaf-framework.org/docs/",
+      "type": [
+        "General"
+      ]
+    }
+  ],
+  "download": [
+    {
+      "url": "https://leaf-framework.org/download/",
+      "type": "Downloads page"
+    }
+  ],
+  "link": [
+    {
+      "url": "https://github.com/leaf-framework/leaf",
+      "type": [
+        "Repository"
+      ]
+    },
+    {
+      "url": "https://gitlab.com/m-unlock/leaf-adapters",
+      "type": [
+        "Other"
+      ]
+    }
+  ],
+  "credit": [
+    {
+      "name": "Wageningen University & Research",
+      "typeEntity": "Institute",
+      "typeRole": [
+        "Developer"
+      ]
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Sparnatural",
+  "biotoolsID": "sparnatural",
+  "description": "Sparnatural provides a visual interface that helps users construct SPARQL queries through guided selections. It is useful for exploring linked-data resources when users need more than browsing and filtering but are not yet comfortable writing SPARQL manually.",
+  "homepage": "https://sparnatural.eu/",
+  "toolType": [
+    "Plug-in",
+    "Workbench",
+    "Web application",
+    "Ontology"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3366",
+      "term": "Data integration and warehousing"
+    },
+    {
+      "uri": "http://edamontology.org/topic_0089",
+      "term": "Ontology and terminology"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_0224",
+          "term": "Query and retrieval"
+        }
+      ]
+    }
+  ],
+  "license": "Apache-2.0",
+  "cost": "Free of charge",
+  "documentation": [
+    {
+      "url": "https://docs.sparnatural.eu/",
+      "type": [
+        "General"
+      ]
+    }
+  ],
+  "download": [
+    {
+      "url": "https://github.com/sparna-git/Sparnatural/releases",
+      "type": "Downloads page"
+    }
+  ],
+  "link": [
+    {
+      "url": "https://github.com/sparna-git/Sparnatural",
+      "type": [
+        "Repository"
+      ]
+    },
+    {
+      "url": "https://github.com/sparna-git/Sparnatural/issues",
+      "type": [
+        "Issue tracker"
+      ]
+    },
+    {
+      "url": "https://sparnatural.eu/demos/demo-dbpedia-en/",
+      "type": [
+        "Other"
+      ]
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}

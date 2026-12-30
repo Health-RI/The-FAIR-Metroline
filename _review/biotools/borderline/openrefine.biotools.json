@@ -1,0 +1,86 @@
+{
+  "name": "OpenRefine",
+  "biotoolsID": "openrefine",
+  "description": "OpenRefine helps users inspect, clean and reconcile tabular data. With RDF extensions, it can be used to transform structured data and metadata into RDF, making it useful when applying semantic models or preparing FAIR metadata and data for exposure.",
+  "homepage": "https://openrefine.org/",
+  "toolType": [
+    "Desktop application"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3366",
+      "term": "Data integration and warehousing"
+    },
+    {
+      "uri": "http://edamontology.org/topic_3572",
+      "term": "Data quality management"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_3435",
+          "term": "Standardisation and normalisation"
+        },
+        {
+          "uri": "http://edamontology.org/operation_3434",
+          "term": "Conversion"
+        },
+        {
+          "uri": "http://edamontology.org/operation_3695",
+          "term": "Filtering"
+        }
+      ]
+    }
+  ],
+  "license": "BSD-3-Clause",
+  "cost": "Free of charge",
+  "documentation": [
+    {
+      "url": "https://openrefine.org/docs",
+      "type": [
+        "General"
+      ]
+    }
+  ],
+  "download": [
+    {
+      "url": "https://openrefine.org/download",
+      "type": "Downloads page"
+    },
+    {
+      "url": "https://github.com/OpenRefine/OpenRefine/releases",
+      "type": "Downloads page"
+    }
+  ],
+  "link": [
+    {
+      "url": "https://github.com/OpenRefine/OpenRefine",
+      "type": [
+        "Repository"
+      ]
+    },
+    {
+      "url": "https://github.com/OpenRefine/OpenRefine/issues",
+      "type": [
+        "Issue tracker"
+      ]
+    },
+    {
+      "url": "https://research-software-directory.org/software/openrefine",
+      "type": [
+        "Software catalogue"
+      ]
+    }
+  ],
+  "otherID": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.595996"
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}

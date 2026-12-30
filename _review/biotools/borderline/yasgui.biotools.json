@@ -1,0 +1,72 @@
+{
+  "name": "Yasgui",
+  "biotoolsID": "yasgui",
+  "description": "YASGUI provides a browser-based interface for writing, running and inspecting SPARQL queries against RDF endpoints. It is useful for users who need direct query access and interactive result exploration.",
+  "homepage": "https://yasgui.triply.cc/",
+  "toolType": [
+    "Web application",
+    "SPARQL endpoint",
+    "Workbench"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3366",
+      "term": "Data integration and warehousing"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_0224",
+          "term": "Query and retrieval"
+        },
+        {
+          "uri": "http://edamontology.org/operation_0337",
+          "term": "Visualisation"
+        }
+      ]
+    }
+  ],
+  "license": "MIT",
+  "cost": "Free of charge",
+  "documentation": [
+    {
+      "url": "https://triply.cc/en-US/docs/yasgui",
+      "type": [
+        "General"
+      ]
+    }
+  ],
+  "download": [
+    {
+      "url": "https://github.com/rdfjs/Yasgui/releases",
+      "type": "Downloads page"
+    }
+  ],
+  "link": [
+    {
+      "url": "https://github.com/rdfjs/Yasgui",
+      "type": [
+        "Repository"
+      ]
+    },
+    {
+      "url": "https://github.com/rdfjs/Yasgui/issues",
+      "type": [
+        "Issue tracker"
+      ]
+    }
+  ],
+  "publication": [
+    {
+      "doi": "10.3233/SW-150197",
+      "type": [
+        "Primary"
+      ]
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}

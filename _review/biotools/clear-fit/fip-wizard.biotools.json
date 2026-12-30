@@ -1,0 +1,53 @@
+{
+  "name": "FIP Wizard",
+  "biotoolsID": "fip_wizard",
+  "description": "FIP Wizard helps communities document their FAIR Implementation Profile by capturing FAIR-enabling resources through a guided questionnaire. It can generate human-readable outputs and machine-actionable nanopublications that can be explored through services such as FAIR Connect and Nanodash.",
+  "homepage": "https://fip.fair-wizard.com/",
+  "toolType": [
+    "Web application",
+    "Database portal",
+    "Web service"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3571",
+      "term": "Data governance"
+    },
+    {
+      "uri": "http://edamontology.org/topic_3572",
+      "term": "Data quality management"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_0226",
+          "term": "Annotation"
+        }
+      ]
+    }
+  ],
+  "license": "MIT",
+  "cost": "Free of charge",
+  "accessibility": "Open access",
+  "documentation": [
+    {
+      "url": "https://wiki.gofair.foundation/docs/fip/content.html",
+      "type": [
+        "User manual"
+      ]
+    }
+  ],
+  "link": [
+    {
+      "url": "https://github.com/fip-wizard/fip-wizard",
+      "type": [
+        "Repository"
+      ]
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}

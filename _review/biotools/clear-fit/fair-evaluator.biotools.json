@@ -1,0 +1,72 @@
+{
+  "name": "FAIR Evaluator",
+  "biotoolsID": "fair_evaluator",
+  "description": "FAIR Evaluator provides an online service to test digital objects and metadata resources against FAIR maturity indicators in an automated way. It reports assessment outcomes and logs that can help identify why a test failed.",
+  "homepage": "https://fairsharing.github.io/FAIR-Evaluator-FrontEnd/#!/collections/new/evaluate",
+  "toolType": [
+    "Web application",
+    "Web API",
+    "Web service"
+  ],
+  "topic": [
+    {
+      "uri": "http://edamontology.org/topic_3572",
+      "term": "Data quality management"
+    }
+  ],
+  "function": [
+    {
+      "operation": [
+        {
+          "uri": "http://edamontology.org/operation_2428",
+          "term": "Validation"
+        }
+      ]
+    }
+  ],
+  "license": "MIT",
+  "cost": "Free of charge",
+  "documentation": [
+    {
+      "url": "https://fairsharing.github.io/FAIR-Evaluator-FrontEnd/#!/#%2F!",
+      "type": [
+        "General"
+      ]
+    },
+    {
+      "url": "https://github.com/FAIRMetrics/Metrics/tree/master/MaturityIndicators",
+      "type": [
+        "User manual"
+      ]
+    },
+    {
+      "url": "https://faircookbook.elixir-europe.org/content/recipes/assessing-fairness/fair-assessment-fairevaluator.html",
+      "type": [
+        "Training material"
+      ]
+    }
+  ],
+  "download": [
+    {
+      "url": "https://github.com/FAIRMetrics/Metrics/releases",
+      "type": "Downloads page"
+    }
+  ],
+  "link": [
+    {
+      "url": "https://github.com/FAIRsharing/FAIR-Evaluator-FrontEnd",
+      "type": [
+        "Repository"
+      ]
+    },
+    {
+      "url": "https://github.com/FAIRMetrics/Metrics/issues",
+      "type": [
+        "Issue tracker"
+      ]
+    }
+  ],
+  "collectionID": [
+    "Tools4FAIR"
+  ]
+}
