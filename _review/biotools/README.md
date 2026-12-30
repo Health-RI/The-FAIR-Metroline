@@ -31,6 +31,8 @@ The files were validated against the official biotoolsSchema (`jsonschema/biotoo
 | Wikidata Query Builder | a query form for Wikidata only |
 | Aspera, Globus | generic file transfer |
 | SURF FileSender | a SURF instance of FileSender. AARNet FileSender already represents the software in bio.tools |
+| ARDC FAIR Data Self-Assessment Tool | It assesses how FAIR a dataset is, but is mainly an assessment questionnaire |
+| FAIR Aware | It is an awareness questionnaire, not a data-processing tool |
 
 ## How to register a tool
 
